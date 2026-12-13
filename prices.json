@@ -1,0 +1,8250 @@
+{
+  "updated": "2026-12-12",
+  "fx": {
+    "day": "2026-12-11",
+    "plnPerUnit": {
+      "PLN": 1,
+      "AUD": 2.6999,
+      "BRL": 0.7156,
+      "CAD": 2.8821,
+      "CHF": 4.8276,
+      "CZK": 0.1829,
+      "DKK": 0.5992,
+      "EUR": 4.4788,
+      "GBP": 5.3577,
+      "JPY": 0.025636,
+      "NOK": 0.4166,
+      "SEK": 0.397,
+      "UAH": 0.0912,
+      "USD": 4.1325
+    },
+    "source": "NBP table A"
+  },
+  "total": 335,
+  "models": [
+    {
+      "id": "moonshotai/kimi-k3.1-pro",
+      "name": "Kimi K3.1 Pro",
+      "vendor": "Moonshot AI",
+      "context": 1048576,
+      "free": false,
+      "check": "disputed",
+      "price": {
+        "provider": "Moonshot AI",
+        "official": true,
+        "input": 2,
+        "output": 10,
+        "cacheRead": 0.2,
+        "discount": null,
+        "quantization": "mxfp4"
+      },
+      "cheapestHost": {
+        "provider": "Relace",
+        "input": 0.2403,
+        "output": 8.1523,
+        "quantization": "fp4",
+        "discount": null
+      },
+      "steps": [],
+      "flex": null,
+      "batch": {
+        "input": 0.372,
+        "output": 5.583
+      }
+    },
+    {
+      "id": "minimax/minimax-m3.1-flash",
+      "name": "MiniMax M3.1 Flash",
+      "vendor": "MiniMax",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Minimax",
+        "official": true,
+        "input": 0.15,
+        "output": 0.6,
+        "cacheRead": 0.015,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": {
+        "provider": "Doubleword",
+        "input": 0.05,
+        "output": 0.12,
+        "quantization": "nvfp4",
+        "discount": null
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017",
+      "name": "DeepSeek V4.1 Flash 1017",
+      "vendor": "DeepSeek",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "DeepSeek",
+        "official": true,
+        "input": 0.3,
+        "output": 1.2,
+        "cacheRead": 0.006,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": {
+        "provider": "Sail Research",
+        "input": 0.026,
+        "output": 0.26,
+        "quantization": "fp4",
+        "discount": null
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "elorian/glimpse",
+      "name": "Glimpse",
+      "vendor": "elorian",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Together",
+        "official": false,
+        "input": 0.6,
+        "output": 3,
+        "cacheRead": 0.06,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "reflection/beam-1.0-501b-a23b",
+      "name": "Beam 1.0 501B A23B",
+      "vendor": "reflection",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "DigitalOcean",
+        "official": false,
+        "input": 0.4,
+        "output": 1.2,
+        "cacheRead": 0.04,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": {
+        "provider": "Nebius",
+        "input": 0.25,
+        "output": 1,
+        "quantization": "fp4",
+        "discount": null
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "meta/muse-spark-open",
+      "name": "Muse Spark Open",
+      "vendor": "Meta",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Fireworks",
+        "official": false,
+        "input": 1.25,
+        "output": 4.25,
+        "cacheRead": 0.15,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": {
+        "provider": "BaseTen",
+        "input": 1.25,
+        "output": 4.25,
+        "quantization": "fp4",
+        "discount": null
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "nvidia/nemotron-3.5-super-vl",
+      "name": "Nemotron 3.5 Super VL",
+      "vendor": "NVIDIA",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Crusoe",
+        "official": false,
+        "input": 0.1,
+        "output": 0.4,
+        "cacheRead": 0.08,
+        "discount": null,
+        "quantization": "bf16"
+      },
+      "cheapestHost": {
+        "provider": "Darkbloom",
+        "input": 0.06,
+        "output": 0.35,
+        "quantization": "nvfp4",
+        "discount": null
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "nvidia/nemotron-3.5-super-vl:free",
+      "name": "Nemotron 3.5 Super VL (free)",
+      "vendor": "NVIDIA",
+      "context": 1000000,
+      "free": true,
+      "check": "single",
+      "price": {
+        "provider": "Nvidia",
+        "official": true,
+        "input": 0,
+        "output": 0,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "liquid/lfm-2.5-24b-a2b",
+      "name": "LFM2.5-24B-A2B",
+      "vendor": "liquid",
+      "context": 128000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Liquid",
+        "official": true,
+        "input": 0.05,
+        "output": 0.7,
+        "cacheRead": 0.025,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "google/gemini-4-argon",
+      "name": "Gemini 4 Argon",
+      "vendor": "Google",
+      "context": 1048576,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Google AI Studio",
+        "official": true,
+        "input": 4,
+        "output": 20,
+        "cacheRead": 0.2,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": {
+        "provider": "Google",
+        "input": 4,
+        "output": 20,
+        "quantization": "unknown",
+        "discount": null
+      },
+      "steps": [],
+      "flex": {
+        "provider": "Google AI Studio",
+        "input": 2,
+        "output": 10,
+        "cacheRead": 0.1
+      },
+      "batch": {
+        "input": 2,
+        "output": 10
+      }
+    },
+    {
+      "id": "scaledown/summarize",
+      "name": "Summarize",
+      "vendor": "scaledown",
+      "context": 1000000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "ScaleDown",
+        "official": true,
+        "input": 0.04,
+        "output": 0,
+        "cacheRead": null,
+        "discount": 0.2,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "scaledown/extract",
+      "name": "Extract",
+      "vendor": "scaledown",
+      "context": 1000000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "ScaleDown",
+        "official": true,
+        "input": 0.04,
+        "output": 0,
+        "cacheRead": null,
+        "discount": 0.2,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "meta/muse-wonder",
+      "name": "Muse Wonder",
+      "vendor": "Meta",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Meta",
+        "official": true,
+        "input": 4,
+        "output": 20,
+        "cacheRead": 0.2,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "anthropic/claude-haiku-5.5",
+      "name": "Claude Haiku 5.5",
+      "vendor": "Anthropic",
+      "context": 1000000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Anthropic",
+        "official": true,
+        "input": 0.1,
+        "output": 0.5,
+        "cacheRead": 0.01,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 100000,
+          "input": 0.5,
+          "output": 2.5,
+          "cacheRead": 0.05
+        }
+      ],
+      "flex": null,
+      "batch": {
+        "input": 0.05,
+        "output": 0.25
+      }
+    },
+    {
+      "id": "google/gemini-nano-banana-2.1",
+      "name": "Nano Banana 2.1",
+      "vendor": "Google",
+      "context": 65536,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Google AI Studio",
+        "official": true,
+        "input": 1.5,
+        "output": 7.5,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": {
+        "provider": "Google",
+        "input": 1.5,
+        "output": 7.5,
+        "quantization": "unknown",
+        "discount": null
+      },
+      "steps": [],
+      "flex": null,
+      "batch": {
+        "input": 0.75,
+        "output": 3.75
+      }
+    },
+    {
+      "id": "mistralai/mistral-large-4-0",
+      "name": "Mistral Large 4",
+      "vendor": "Mistral AI",
+      "context": 1048576,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Mistral",
+        "official": true,
+        "input": 0.7,
+        "output": 2.1,
+        "cacheRead": 0.07,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "inclusionai/ling-3.1-flash",
+      "name": "Ling 3.1 Flash",
+      "vendor": "inclusionai",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Ant Digital",
+        "official": false,
+        "input": 0.3,
+        "output": 0.9,
+        "cacheRead": 0.06,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "openai/gpt-6.1-sol-pro",
+      "name": "GPT-6.1 Sol Pro",
+      "vendor": "OpenAI",
+      "context": 1050000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 2,
+        "output": 10,
+        "cacheRead": 0.1,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 272000,
+          "input": 4,
+          "output": 15,
+          "cacheRead": 0.2
+        }
+      ],
+      "flex": {
+        "provider": "OpenAI",
+        "input": 1,
+        "output": 5,
+        "cacheRead": 0.05
+      },
+      "batch": {
+        "input": 1,
+        "output": 5
+      }
+    },
+    {
+      "id": "openai/gpt-6.1-sol",
+      "name": "GPT-6.1 Sol",
+      "vendor": "OpenAI",
+      "context": 1050000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 2,
+        "output": 10,
+        "cacheRead": 0.1,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 272000,
+          "input": 4,
+          "output": 15,
+          "cacheRead": 0.2
+        }
+      ],
+      "flex": {
+        "provider": "OpenAI",
+        "input": 1,
+        "output": 5,
+        "cacheRead": 0.05
+      },
+      "batch": {
+        "input": 1,
+        "output": 5
+      }
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.5",
+      "name": "Claude Sonnet 5.5",
+      "vendor": "Anthropic",
+      "context": 1000000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Anthropic",
+        "official": true,
+        "input": 2,
+        "output": 10,
+        "cacheRead": 0.1,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": {
+        "input": 1,
+        "output": 5
+      }
+    },
+    {
+      "id": "perceptron/perceptron-mk1.5",
+      "name": "Perceptron Mk1.5",
+      "vendor": "perceptron",
+      "context": 36864,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Perceptron",
+        "official": true,
+        "input": 0.15,
+        "output": 1.5,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "fireworks/ember-1",
+      "name": "Ember-1",
+      "vendor": "fireworks",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Fireworks",
+        "official": true,
+        "input": 3,
+        "output": 15,
+        "cacheRead": 0.3,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "z-ai/glm-5.3-prime",
+      "name": "GLM 5.3 Prime",
+      "vendor": "Z.AI",
+      "context": 1000000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Alibaba",
+        "official": false,
+        "input": 1.68,
+        "output": 5.28,
+        "cacheRead": 0.336,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "qwen/qwen3.8-max-prime",
+      "name": "Qwen3.8 Max Prime",
+      "vendor": "Qwen (Alibaba)",
+      "context": 1000000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Alibaba",
+        "official": true,
+        "input": 4,
+        "output": 12,
+        "cacheRead": 0.5,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "aion-labs/aion-3.5-mini",
+      "name": "Aion 3.5 Mini",
+      "vendor": "aion-labs",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "AionLabs",
+        "official": true,
+        "input": 0.7,
+        "output": 1.4,
+        "cacheRead": 0.18,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "aion-labs/aion-3.5",
+      "name": "Aion 3.5",
+      "vendor": "aion-labs",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "AionLabs",
+        "official": true,
+        "input": 3,
+        "output": 6,
+        "cacheRead": 0.75,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "cohere/command-a-plus",
+      "name": "Command A+",
+      "vendor": "Cohere",
+      "context": 192000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Cohere",
+        "official": true,
+        "input": 0.3,
+        "output": 1.5,
+        "cacheRead": 0.15,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "openai/gpt-6-luna-pro",
+      "name": "GPT-6 Luna Pro",
+      "vendor": "OpenAI",
+      "context": 1050000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 0.1,
+        "output": 0.5,
+        "cacheRead": 0.01,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 272000,
+          "input": 0.2,
+          "output": 0.75,
+          "cacheRead": 0.02
+        }
+      ],
+      "flex": {
+        "provider": "OpenAI",
+        "input": 0.05,
+        "output": 0.25,
+        "cacheRead": 0.005
+      },
+      "batch": {
+        "input": 0.05,
+        "output": 0.25
+      }
+    },
+    {
+      "id": "openai/gpt-6-luna",
+      "name": "GPT-6 Luna",
+      "vendor": "OpenAI",
+      "context": 1050000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 0.1,
+        "output": 0.5,
+        "cacheRead": 0.01,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 272000,
+          "input": 0.2,
+          "output": 0.75,
+          "cacheRead": 0.02
+        }
+      ],
+      "flex": {
+        "provider": "OpenAI",
+        "input": 0.05,
+        "output": 0.25,
+        "cacheRead": 0.005
+      },
+      "batch": {
+        "input": 0.05,
+        "output": 0.25
+      }
+    },
+    {
+      "id": "openai/gpt-6-sol-pro",
+      "name": "GPT-6 Sol Pro",
+      "vendor": "OpenAI",
+      "context": 1050000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 2,
+        "output": 10,
+        "cacheRead": 0.2,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 272000,
+          "input": 4,
+          "output": 15,
+          "cacheRead": 0.4
+        }
+      ],
+      "flex": {
+        "provider": "OpenAI",
+        "input": 1,
+        "output": 5,
+        "cacheRead": 0.1
+      },
+      "batch": {
+        "input": 1,
+        "output": 5
+      }
+    },
+    {
+      "id": "openai/gpt-6-sol",
+      "name": "GPT-6 Sol",
+      "vendor": "OpenAI",
+      "context": 1050000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 2,
+        "output": 10,
+        "cacheRead": 0.2,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 272000,
+          "input": 4,
+          "output": 15,
+          "cacheRead": 0.4
+        }
+      ],
+      "flex": {
+        "provider": "OpenAI",
+        "input": 1,
+        "output": 5,
+        "cacheRead": 0.1
+      },
+      "batch": {
+        "input": 1,
+        "output": 5
+      }
+    },
+    {
+      "id": "anthropic/claude-opus-5.5",
+      "name": "Claude Opus 5.5",
+      "vendor": "Anthropic",
+      "context": 1000000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Anthropic",
+        "official": true,
+        "input": 4,
+        "output": 20,
+        "cacheRead": 0.2,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": {
+        "input": 2,
+        "output": 10
+      }
+    },
+    {
+      "id": "xiaomi/mimo-v2.6-pro-ultraspeed",
+      "name": "MiMo-V2.6-Pro-UltraSpeed",
+      "vendor": "Xiaomi",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Xiaomi",
+        "official": true,
+        "input": 4.35,
+        "output": 8.7,
+        "cacheRead": 0.036,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "xiaomi/mimo-v2.6-flash",
+      "name": "MiMo-V2.6-Flash",
+      "vendor": "Xiaomi",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Xiaomi",
+        "official": true,
+        "input": 0.14,
+        "output": 0.28,
+        "cacheRead": 0.0028,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": {
+        "provider": "Darkbloom",
+        "input": 0.1,
+        "output": 0.2772,
+        "quantization": "fp4",
+        "discount": null
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "xiaomi/mimo-v2.6-pro",
+      "name": "MiMo-V2.6-Pro",
+      "vendor": "Xiaomi",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Xiaomi",
+        "official": true,
+        "input": 0.435,
+        "output": 0.87,
+        "cacheRead": 0.0036,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": {
+        "provider": "DeepInfra",
+        "input": 0.387,
+        "output": 0.783,
+        "quantization": "fp8",
+        "discount": 0.1
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "x-ai/grok-4.7",
+      "name": "Grok 4.7",
+      "vendor": "xAI",
+      "context": 500000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "xAI",
+        "official": true,
+        "input": 2,
+        "output": 6,
+        "cacheRead": 0.5,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 200000,
+          "input": 4,
+          "output": 12,
+          "cacheRead": 1
+        }
+      ],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "qwen/qwen3.8-omni-flash",
+      "name": "Qwen3.8 Omni Flash",
+      "vendor": "Qwen (Alibaba)",
+      "context": 1000000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Alibaba",
+        "official": true,
+        "input": 0.15,
+        "output": 0.47,
+        "cacheRead": 0.016,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "prism-ml/ternary-bonsai-2-27b",
+      "name": "Ternary Bonsai 2 27B",
+      "vendor": "prism-ml",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Darkbloom",
+        "official": false,
+        "input": 0.075,
+        "output": 0.5,
+        "cacheRead": 0.0375,
+        "discount": null,
+        "quantization": "int4"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "z-ai/glm-5.3-flashx",
+      "name": "GLM 5.3 FlashX",
+      "vendor": "Z.AI",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Z.AI",
+        "official": true,
+        "input": 0.37,
+        "output": 1.25,
+        "cacheRead": 0.075,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "inference-net/schematron-v2-turbo",
+      "name": "Schematron V2 Turbo",
+      "vendor": "inference-net",
+      "context": 128000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "InferenceNet",
+        "official": true,
+        "input": 0.03,
+        "output": 0.15,
+        "cacheRead": 0.03,
+        "discount": null,
+        "quantization": "bf16"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "inference-net/schematron-v2-small",
+      "name": "Schematron V2 Small",
+      "vendor": "inference-net",
+      "context": 128000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "InferenceNet",
+        "official": true,
+        "input": 0.05,
+        "output": 0.23,
+        "cacheRead": 0.05,
+        "discount": null,
+        "quantization": "bf16"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "sakana/fugu-ultra-v2",
+      "name": "Fugu Ultra v2",
+      "vendor": "sakana",
+      "context": 1000000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Sakana AI",
+        "official": true,
+        "input": 5,
+        "output": 30,
+        "cacheRead": 0.5,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 272000,
+          "input": 10,
+          "output": 45,
+          "cacheRead": 1
+        }
+      ],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "sakana/fugu-max",
+      "name": "Fugu Max",
+      "vendor": "sakana",
+      "context": 1000000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Sakana AI",
+        "official": true,
+        "input": 2,
+        "output": 6,
+        "cacheRead": 0.25,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "inclusionai/ling-3.0-flash-vl",
+      "name": "Ling 3.0 Flash VL",
+      "vendor": "inclusionai",
+      "context": 131072,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "DeepInfra",
+        "official": false,
+        "input": 0.06,
+        "output": 0.18,
+        "cacheRead": 0.012,
+        "discount": null,
+        "quantization": "fp4"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash",
+      "name": "DeepSeek V4.1 Flash",
+      "vendor": "DeepSeek",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Particle AI",
+        "official": false,
+        "input": 0.11,
+        "output": 0.48,
+        "cacheRead": 0.003,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": {
+        "provider": "Relace",
+        "input": 0.15,
+        "output": 0.2,
+        "quantization": "fp4",
+        "discount": null
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "openai/gpt-6-astra",
+      "name": "GPT-6 Astra",
+      "vendor": "OpenAI",
+      "context": 1050000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 10,
+        "output": 50,
+        "cacheRead": 1,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 272000,
+          "input": 20,
+          "output": 75,
+          "cacheRead": 2
+        }
+      ],
+      "flex": {
+        "provider": "OpenAI",
+        "input": 5,
+        "output": 25,
+        "cacheRead": 0.5
+      },
+      "batch": {
+        "input": 5,
+        "output": 25
+      }
+    },
+    {
+      "id": "openai/gpt-6-astra-pro",
+      "name": "GPT-6 Astra Pro",
+      "vendor": "OpenAI",
+      "context": 1050000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 10,
+        "output": 50,
+        "cacheRead": 1,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 272000,
+          "input": 20,
+          "output": 75,
+          "cacheRead": 2
+        }
+      ],
+      "flex": {
+        "provider": "OpenAI",
+        "input": 5,
+        "output": 25,
+        "cacheRead": 0.5
+      },
+      "batch": {
+        "input": 5,
+        "output": 25
+      }
+    },
+    {
+      "id": "qwen/qwen3.8-max-0902",
+      "name": "Qwen3.8 Max (0902)",
+      "vendor": "Qwen (Alibaba)",
+      "context": 1000000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Alibaba",
+        "official": true,
+        "input": 2,
+        "output": 6,
+        "cacheRead": 0.25,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": {
+        "input": 1.15,
+        "output": 3.45
+      }
+    },
+    {
+      "id": "meta/muse-spark-1.3-contributor",
+      "name": "Muse Spark 1.3 Contributor",
+      "vendor": "Meta",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Meta",
+        "official": true,
+        "input": 0.1,
+        "output": 0.2,
+        "cacheRead": 0.002,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "meta/muse-spark-1.3",
+      "name": "Muse Spark 1.3",
+      "vendor": "Meta",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Meta",
+        "official": true,
+        "input": 1.25,
+        "output": 4.25,
+        "cacheRead": 0.15,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "google/gemini-3.8-flash",
+      "name": "Gemini 3.8 Flash",
+      "vendor": "Google",
+      "context": 1048576,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Google AI Studio",
+        "official": true,
+        "input": 0.75,
+        "output": 3.75,
+        "cacheRead": 0.075,
+        "discount": 0.5,
+        "quantization": "unknown"
+      },
+      "cheapestHost": {
+        "provider": "Google",
+        "input": 0.75,
+        "output": 3.75,
+        "quantization": "unknown",
+        "discount": 0.5
+      },
+      "steps": [],
+      "flex": {
+        "provider": "Google AI Studio",
+        "input": 0.375,
+        "output": 1.875,
+        "cacheRead": 0.0375
+      },
+      "batch": {
+        "input": 0.375,
+        "output": 1.875
+      }
+    },
+    {
+      "id": "anthropic/claude-fable-5.1",
+      "name": "Claude Fable 5.1",
+      "vendor": "Anthropic",
+      "context": 1000000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Anthropic",
+        "official": true,
+        "input": 10,
+        "output": 50,
+        "cacheRead": 0.25,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": {
+        "input": 5,
+        "output": 25
+      }
+    },
+    {
+      "id": "ibm-granite/granite-4.2-8b",
+      "name": "Granite 4.2 8B",
+      "vendor": "ibm-granite",
+      "context": 131072,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "CoreWeave",
+        "official": false,
+        "input": 0.06,
+        "output": 0.15,
+        "cacheRead": 0.015,
+        "discount": null,
+        "quantization": "bf16"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "qwen/qwen3.8-flash",
+      "name": "Qwen3.8 Flash",
+      "vendor": "Qwen (Alibaba)",
+      "context": 1000000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Alibaba",
+        "official": true,
+        "input": 0.15,
+        "output": 0.507078,
+        "cacheRead": 0.018584,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": {
+        "provider": "Featherless",
+        "input": 0.15,
+        "output": 0.5,
+        "quantization": "fp8",
+        "discount": null
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "z-ai/glm-5.3-flash",
+      "name": "GLM 5.3 Flash",
+      "vendor": "Z.AI",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Z.AI",
+        "official": true,
+        "input": 0.15,
+        "output": 0.5,
+        "cacheRead": 0.03,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": {
+        "provider": "Relace",
+        "input": 0.0356,
+        "output": 0.0784,
+        "quantization": "fp4",
+        "discount": null
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "meta/muse-spark-1.2-contributor",
+      "name": "Muse Spark 1.2 Contributor",
+      "vendor": "Meta",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Meta",
+        "official": true,
+        "input": 0.1,
+        "output": 0.2,
+        "cacheRead": 0.002,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "deepseek/deepseek-v4-flash-vision-exp",
+      "name": "DeepSeek V4 Flash Vision Exp",
+      "vendor": "DeepSeek",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "DeepInfra",
+        "official": false,
+        "input": 0.2156,
+        "output": 0.6468,
+        "cacheRead": 0.00686,
+        "discount": 0.51,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": {
+        "provider": "DeepInfra",
+        "input": 0.17248,
+        "output": 0.51744,
+        "cacheRead": 0.005488
+      },
+      "batch": null
+    },
+    {
+      "id": "tencent/hy-mt2-1.8b",
+      "name": "Hy-MT2-1.8B",
+      "vendor": "Tencent",
+      "context": 8192,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Tencent",
+        "official": true,
+        "input": 0.044,
+        "output": 0.177,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "tencent/hy-mt2-30b-a3b",
+      "name": "Hy-MT2-30B-A3B",
+      "vendor": "Tencent",
+      "context": 8192,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Tencent",
+        "official": true,
+        "input": 0.074,
+        "output": 0.295,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "tencent/hy-mt2-7b",
+      "name": "Hy-MT2-7B",
+      "vendor": "Tencent",
+      "context": 8192,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Tencent",
+        "official": true,
+        "input": 0.074,
+        "output": 0.295,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "z-ai/glm-5.3",
+      "name": "GLM 5.3",
+      "vendor": "Z.AI",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Z.AI",
+        "official": true,
+        "input": 1.4,
+        "output": 4.4,
+        "cacheRead": 0.26,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": {
+        "provider": "Relace",
+        "input": 0.0698,
+        "output": 1.32,
+        "quantization": "fp4",
+        "discount": null
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "qwen/qwen3.8-27b",
+      "name": "Qwen3.8 27B",
+      "vendor": "Qwen (Alibaba)",
+      "context": 1024000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Alibaba",
+        "official": true,
+        "input": 0.425,
+        "output": 2.55,
+        "cacheRead": 0.085,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": {
+        "provider": "Chutes",
+        "input": 0.06,
+        "output": 1.25,
+        "quantization": "fp8",
+        "discount": null
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "google/gemini-3.7-flash",
+      "name": "Gemini 3.7 Flash",
+      "vendor": "Google",
+      "context": 1048576,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Google AI Studio",
+        "official": true,
+        "input": 0.75,
+        "output": 3.75,
+        "cacheRead": 0.075,
+        "discount": 0.5,
+        "quantization": "unknown"
+      },
+      "cheapestHost": {
+        "provider": "Google",
+        "input": 0.75,
+        "output": 3.75,
+        "quantization": "unknown",
+        "discount": 0.5
+      },
+      "steps": [],
+      "flex": {
+        "provider": "Google AI Studio",
+        "input": 0.375,
+        "output": 1.875,
+        "cacheRead": 0.0375
+      },
+      "batch": {
+        "input": 0.375,
+        "output": 1.875
+      }
+    },
+    {
+      "id": "bytedance-seed/seed-2-1-turbo",
+      "name": "Seed 2.1 Turbo",
+      "vendor": "ByteDance Seed",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Seed",
+        "official": true,
+        "input": 0.5,
+        "output": 2.5,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "qwen/qwen3.8-2.4t-a95b",
+      "name": "Qwen3.8 2.4T A95B",
+      "vendor": "Qwen (Alibaba)",
+      "context": 1000000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Alibaba",
+        "official": true,
+        "input": 2,
+        "output": 6,
+        "cacheRead": 0.25,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "deepseek/deepseek-v4-pro-0813",
+      "name": "DeepSeek V4 Pro 0813",
+      "vendor": "DeepSeek",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "DeepSeek",
+        "official": true,
+        "input": 1.32,
+        "output": 3.96,
+        "cacheRead": 0.044,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": {
+        "provider": "Baidu",
+        "input": 0.54912,
+        "output": 1.64736,
+        "quantization": "fp8",
+        "discount": 0.584
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "x-ai/grok-4.6",
+      "name": "Grok 4.6",
+      "vendor": "xAI",
+      "context": 500000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "xAI",
+        "official": true,
+        "input": 2,
+        "output": 6,
+        "cacheRead": 0.5,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 200000,
+          "input": 4,
+          "output": 12,
+          "cacheRead": 1
+        }
+      ],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "nvidia/nemotron-3.5-lightning",
+      "name": "Nemotron 3.5 Lightning",
+      "vendor": "NVIDIA",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "CoreWeave",
+        "official": false,
+        "input": 0.05,
+        "output": 0.16,
+        "cacheRead": 0.01,
+        "discount": null,
+        "quantization": "bf16"
+      },
+      "cheapestHost": {
+        "provider": "Darkbloom",
+        "input": 0.02,
+        "output": 0.096,
+        "quantization": "int4",
+        "discount": null
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "nvidia/nemotron-3.5-lightning:free",
+      "name": "Nemotron 3.5 Lightning (free)",
+      "vendor": "NVIDIA",
+      "context": 1000000,
+      "free": true,
+      "check": "single",
+      "price": {
+        "provider": "Nvidia",
+        "official": true,
+        "input": 0,
+        "output": 0,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "nvfp4"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "sakana/sakana-namazu",
+      "name": "Sakana Namazu",
+      "vendor": "sakana",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Sakana AI",
+        "official": true,
+        "input": 1.9,
+        "output": 6,
+        "cacheRead": 0.3,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "upstage/solar-pro4",
+      "name": "Solar Pro 4",
+      "vendor": "upstage",
+      "context": 524288,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Upstage",
+        "official": true,
+        "input": 0.15,
+        "output": 0.6,
+        "cacheRead": 0.03,
+        "discount": 0.5,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "meta/muse-glimmer-30b",
+      "name": "Muse Glimmer 30B",
+      "vendor": "Meta",
+      "context": 131072,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "ModelRun",
+        "official": false,
+        "input": 0.25,
+        "output": 1.1,
+        "cacheRead": 0.03,
+        "discount": null,
+        "quantization": "bf16"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "meta/muse-spark-1.2",
+      "name": "Muse Spark 1.2",
+      "vendor": "Meta",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Meta",
+        "official": true,
+        "input": 1.25,
+        "output": 4.25,
+        "cacheRead": 0.15,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "deepseek/deepseek-v4-flash-0731",
+      "name": "DeepSeek V4 Flash 0731",
+      "vendor": "DeepSeek",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "DeepInfra",
+        "official": false,
+        "input": 0.06,
+        "output": 0.18,
+        "cacheRead": 0.015,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": {
+        "provider": "DeepInfra",
+        "input": 0.048,
+        "output": 0.144,
+        "cacheRead": 0.012
+      },
+      "batch": null
+    },
+    {
+      "id": "thinkingmachines/inkling-small",
+      "name": "Inkling Small",
+      "vendor": "thinkingmachines",
+      "context": 524288,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "DeepInfra",
+        "official": false,
+        "input": 0.45,
+        "output": 1.2,
+        "cacheRead": 0.1,
+        "discount": null,
+        "quantization": "fp4"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "qwen/qwen3.7-flash",
+      "name": "Qwen3.7 Flash",
+      "vendor": "Qwen (Alibaba)",
+      "context": 1000000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Alibaba",
+        "official": true,
+        "input": 0.03,
+        "output": 0.13,
+        "cacheRead": 0.006,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 32000,
+          "input": 0.1,
+          "output": 0.4,
+          "cacheRead": 0.02
+        },
+        {
+          "fromPromptTokens": 256000,
+          "input": 0.2,
+          "output": 0.8,
+          "cacheRead": 0.04
+        }
+      ],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "anthropic/claude-opus-5",
+      "name": "Claude Opus 5",
+      "vendor": "Anthropic",
+      "context": 1000000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Anthropic",
+        "official": true,
+        "input": 5,
+        "output": 25,
+        "cacheRead": 0.5,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": {
+        "input": 2.5,
+        "output": 12.5
+      }
+    },
+    {
+      "id": "inclusionai/ling-3.0-flash",
+      "name": "Ling 3.0 Flash",
+      "vendor": "inclusionai",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Ant Digital",
+        "official": false,
+        "input": 0.021,
+        "output": 0.063,
+        "cacheRead": 0.0042,
+        "discount": 0.65,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "google/gemini-3.6-flash",
+      "name": "Gemini 3.6 Flash",
+      "vendor": "Google",
+      "context": 1048576,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Google AI Studio",
+        "official": true,
+        "input": 0.75,
+        "output": 3.75,
+        "cacheRead": 0.075,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": {
+        "provider": "Google",
+        "input": 0.75,
+        "output": 3.75,
+        "quantization": "unknown",
+        "discount": null
+      },
+      "steps": [],
+      "flex": {
+        "provider": "Google AI Studio",
+        "input": 0.375,
+        "output": 1.875,
+        "cacheRead": 0.0375
+      },
+      "batch": {
+        "input": 0.375,
+        "output": 1.875
+      }
+    },
+    {
+      "id": "google/gemini-3.5-flash-lite",
+      "name": "Gemini 3.5 Flash Lite",
+      "vendor": "Google",
+      "context": 1048576,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Google AI Studio",
+        "official": true,
+        "input": 0.3,
+        "output": 2.5,
+        "cacheRead": 0.03,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": {
+        "provider": "Google",
+        "input": 0.3,
+        "output": 2.5,
+        "quantization": "unknown",
+        "discount": null
+      },
+      "steps": [],
+      "flex": {
+        "provider": "Google AI Studio",
+        "input": 0.15,
+        "output": 1.25,
+        "cacheRead": 0.015
+      },
+      "batch": {
+        "input": 0.15,
+        "output": 1.25
+      }
+    },
+    {
+      "id": "thinkingmachines/inkling",
+      "name": "Inkling",
+      "vendor": "thinkingmachines",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Modal",
+        "official": false,
+        "input": 1.2,
+        "output": 5,
+        "cacheRead": 0.27,
+        "discount": null,
+        "quantization": "nvfp4"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "moonshotai/kimi-k3",
+      "name": "Kimi K3",
+      "vendor": "Moonshot AI",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Moonshot AI",
+        "official": true,
+        "input": 3,
+        "output": 15,
+        "cacheRead": 0.3,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": {
+        "provider": "Relace",
+        "input": 0.45,
+        "output": 3.5,
+        "quantization": "fp4",
+        "discount": null
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "meta/muse-spark-1.1",
+      "name": "Muse Spark 1.1",
+      "vendor": "Meta",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Meta",
+        "official": true,
+        "input": 1.25,
+        "output": 4.25,
+        "cacheRead": 0.15,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "openai/gpt-5.6-luna-pro",
+      "name": "GPT-5.6 Luna Pro",
+      "vendor": "OpenAI",
+      "context": 1050000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 0.2,
+        "output": 1.2,
+        "cacheRead": 0.02,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 272000,
+          "input": 0.4,
+          "output": 1.8,
+          "cacheRead": 0.04
+        }
+      ],
+      "flex": {
+        "provider": "OpenAI",
+        "input": 0.1,
+        "output": 0.6,
+        "cacheRead": 0.01
+      },
+      "batch": {
+        "input": 0.1,
+        "output": 0.6
+      }
+    },
+    {
+      "id": "openai/gpt-5.6-luna",
+      "name": "GPT-5.6 Luna",
+      "vendor": "OpenAI",
+      "context": 1050000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 0.2,
+        "output": 1.2,
+        "cacheRead": 0.02,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 272000,
+          "input": 0.4,
+          "output": 1.8,
+          "cacheRead": 0.04
+        }
+      ],
+      "flex": {
+        "provider": "OpenAI",
+        "input": 0.1,
+        "output": 0.6,
+        "cacheRead": 0.01
+      },
+      "batch": {
+        "input": 0.1,
+        "output": 0.6
+      }
+    },
+    {
+      "id": "openai/gpt-5.6-terra-pro",
+      "name": "GPT-5.6 Terra Pro",
+      "vendor": "OpenAI",
+      "context": 1050000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 2,
+        "output": 12,
+        "cacheRead": 0.2,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 272000,
+          "input": 4,
+          "output": 18,
+          "cacheRead": 0.4
+        }
+      ],
+      "flex": {
+        "provider": "OpenAI",
+        "input": 1,
+        "output": 6,
+        "cacheRead": 0.1
+      },
+      "batch": {
+        "input": 1,
+        "output": 6
+      }
+    },
+    {
+      "id": "openai/gpt-5.6-terra",
+      "name": "GPT-5.6 Terra",
+      "vendor": "OpenAI",
+      "context": 1050000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 2,
+        "output": 12,
+        "cacheRead": 0.2,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 272000,
+          "input": 4,
+          "output": 18,
+          "cacheRead": 0.4
+        }
+      ],
+      "flex": {
+        "provider": "OpenAI",
+        "input": 1,
+        "output": 6,
+        "cacheRead": 0.1
+      },
+      "batch": {
+        "input": 1,
+        "output": 6
+      }
+    },
+    {
+      "id": "openai/gpt-5.6-sol-pro",
+      "name": "GPT-5.6 Sol Pro",
+      "vendor": "OpenAI",
+      "context": 1050000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 5,
+        "output": 30,
+        "cacheRead": 0.5,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 272000,
+          "input": 10,
+          "output": 45,
+          "cacheRead": 1
+        }
+      ],
+      "flex": {
+        "provider": "OpenAI",
+        "input": 2.5,
+        "output": 15,
+        "cacheRead": 0.25
+      },
+      "batch": {
+        "input": 2.5,
+        "output": 15
+      }
+    },
+    {
+      "id": "openai/gpt-5.6-sol",
+      "name": "GPT-5.6 Sol",
+      "vendor": "OpenAI",
+      "context": 1050000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 5,
+        "output": 30,
+        "cacheRead": 0.5,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 272000,
+          "input": 10,
+          "output": 45,
+          "cacheRead": 1
+        }
+      ],
+      "flex": {
+        "provider": "OpenAI",
+        "input": 2.5,
+        "output": 15,
+        "cacheRead": 0.25
+      },
+      "batch": {
+        "input": 2.5,
+        "output": 15
+      }
+    },
+    {
+      "id": "x-ai/grok-4.5",
+      "name": "Grok 4.5",
+      "vendor": "xAI",
+      "context": 500000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "xAI",
+        "official": true,
+        "input": 2,
+        "output": 6,
+        "cacheRead": 0.3,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 200000,
+          "input": 4,
+          "output": 12,
+          "cacheRead": 0.6
+        }
+      ],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "aion-labs/aion-3.0-mini",
+      "name": "Aion-3.0-Mini",
+      "vendor": "aion-labs",
+      "context": 131072,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "AionLabs",
+        "official": true,
+        "input": 0.7,
+        "output": 1.4,
+        "cacheRead": 0.18,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "aion-labs/aion-3.0",
+      "name": "Aion-3.0",
+      "vendor": "aion-labs",
+      "context": 131072,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "AionLabs",
+        "official": true,
+        "input": 3,
+        "output": 6,
+        "cacheRead": 0.75,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "anthropic/claude-sonnet-5",
+      "name": "Claude Sonnet 5",
+      "vendor": "Anthropic",
+      "context": 1000000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Anthropic",
+        "official": true,
+        "input": 2,
+        "output": 10,
+        "cacheRead": 0.2,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": {
+        "input": 1,
+        "output": 5
+      }
+    },
+    {
+      "id": "google/gemini-3.1-flash-lite-image",
+      "name": "Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image)",
+      "vendor": "Google",
+      "context": 65536,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Google AI Studio",
+        "official": true,
+        "input": 0.25,
+        "output": 1.5,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": {
+        "provider": "Google",
+        "input": 0.25,
+        "output": 1.5,
+        "quantization": "unknown",
+        "discount": null
+      },
+      "steps": [],
+      "flex": null,
+      "batch": {
+        "input": 0.125,
+        "output": 0.75
+      }
+    },
+    {
+      "id": "sakana/fugu-ultra",
+      "name": "Fugu Ultra",
+      "vendor": "sakana",
+      "context": 1000000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Sakana AI",
+        "official": true,
+        "input": 5,
+        "output": 30,
+        "cacheRead": 0.5,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 272000,
+          "input": 10,
+          "output": 45,
+          "cacheRead": 1
+        }
+      ],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "google/gemini-3.1-flash-image",
+      "name": "Nano Banana 2 (Gemini 3.1 Flash Image)",
+      "vendor": "Google",
+      "context": 131072,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Google AI Studio",
+        "official": true,
+        "input": 0.5,
+        "output": 3,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": {
+        "provider": "Google",
+        "input": 0.5,
+        "output": 3,
+        "quantization": "unknown",
+        "discount": null
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "google/gemini-3-pro-image",
+      "name": "Nano Banana Pro (Gemini 3 Pro Image)",
+      "vendor": "Google",
+      "context": 131072,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Google AI Studio",
+        "official": true,
+        "input": 2,
+        "output": 12,
+        "cacheRead": 0.2,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": {
+        "provider": "Google",
+        "input": 2,
+        "output": 12,
+        "quantization": "unknown",
+        "discount": null
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "z-ai/glm-5.2",
+      "name": "GLM 5.2",
+      "vendor": "Z.AI",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Z.AI",
+        "official": true,
+        "input": 1.4,
+        "output": 4.4,
+        "cacheRead": 0.26,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": {
+        "provider": "Relace",
+        "input": 0.0069,
+        "output": 2.61,
+        "quantization": "fp4",
+        "discount": null
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "moonshotai/kimi-k2.7-code",
+      "name": "Kimi K2.7 Code",
+      "vendor": "Moonshot AI",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Moonshot AI",
+        "official": true,
+        "input": 0.95,
+        "output": 4,
+        "cacheRead": 0.19,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": {
+        "provider": "CoreWeave",
+        "input": 0.6,
+        "output": 3,
+        "quantization": "int4",
+        "discount": null
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "anthropic/claude-fable-5",
+      "name": "Claude Fable 5",
+      "vendor": "Anthropic",
+      "context": 1000000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Anthropic",
+        "official": true,
+        "input": 10,
+        "output": 50,
+        "cacheRead": 1,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": {
+        "input": 5,
+        "output": 25
+      }
+    },
+    {
+      "id": "nvidia/nemotron-3-ultra-550b-a55b",
+      "name": "Nemotron 3 Ultra",
+      "vendor": "NVIDIA",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "KT",
+        "official": false,
+        "input": 0.25,
+        "output": 2,
+        "cacheRead": 0.1,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "name": "Nemotron 3 Ultra (free)",
+      "vendor": "NVIDIA",
+      "context": 1000000,
+      "free": true,
+      "check": "single",
+      "price": {
+        "provider": "Nvidia",
+        "official": true,
+        "input": 0,
+        "output": 0,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "qwen/qwen3.7-plus",
+      "name": "Qwen3.7 Plus",
+      "vendor": "Qwen (Alibaba)",
+      "context": 1000000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Alibaba",
+        "official": true,
+        "input": 0.2208,
+        "output": 0.8808,
+        "cacheRead": 0.0448,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 256000,
+          "input": 0.6608,
+          "output": 2.6408,
+          "cacheRead": 0.1328
+        }
+      ],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "minimax/minimax-m3",
+      "name": "MiniMax M3",
+      "vendor": "MiniMax",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Minimax",
+        "official": true,
+        "input": 0.3,
+        "output": 1.2,
+        "cacheRead": 0.06,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": {
+        "provider": "CoreWeave",
+        "input": 0.23,
+        "output": 0.96,
+        "quantization": "fp4",
+        "discount": null
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "stepfun/step-3.7-flash",
+      "name": "Step 3.7 Flash",
+      "vendor": "StepFun",
+      "context": 256000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "StepFun",
+        "official": true,
+        "input": 0.2,
+        "output": 1.15,
+        "cacheRead": 0.04,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "anthropic/claude-opus-4.8",
+      "name": "Claude Opus 4.8",
+      "vendor": "Anthropic",
+      "context": 1000000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Anthropic",
+        "official": true,
+        "input": 5,
+        "output": 25,
+        "cacheRead": 0.5,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": {
+        "input": 2.5,
+        "output": 12.5
+      }
+    },
+    {
+      "id": "qwen/qwen3.7-max",
+      "name": "Qwen3.7 Max",
+      "vendor": "Qwen (Alibaba)",
+      "context": 1000000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Alibaba",
+        "official": true,
+        "input": 1.475,
+        "output": 4.425,
+        "cacheRead": 0.295,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "google/gemini-3.5-flash",
+      "name": "Gemini 3.5 Flash",
+      "vendor": "Google",
+      "context": 1048576,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Google AI Studio",
+        "official": true,
+        "input": 1.5,
+        "output": 9,
+        "cacheRead": 0.15,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": {
+        "provider": "Google",
+        "input": 1.5,
+        "output": 9,
+        "quantization": "unknown",
+        "discount": null
+      },
+      "steps": [],
+      "flex": {
+        "provider": "Google AI Studio",
+        "input": 0.75,
+        "output": 4.5,
+        "cacheRead": 0.075
+      },
+      "batch": {
+        "input": 0.75,
+        "output": 4.5
+      }
+    },
+    {
+      "id": "perceptron/perceptron-mk1",
+      "name": "Perceptron Mk1",
+      "vendor": "perceptron",
+      "context": 32768,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Perceptron",
+        "official": true,
+        "input": 0.15,
+        "output": 1.5,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "google/gemini-3.1-flash-lite",
+      "name": "Gemini 3.1 Flash Lite",
+      "vendor": "Google",
+      "context": 1048576,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Google AI Studio",
+        "official": true,
+        "input": 0.25,
+        "output": 1.5,
+        "cacheRead": 0.025,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": {
+        "provider": "Google",
+        "input": 0.25,
+        "output": 1.5,
+        "quantization": "unknown",
+        "discount": null
+      },
+      "steps": [],
+      "flex": {
+        "provider": "Google AI Studio",
+        "input": 0.125,
+        "output": 0.75,
+        "cacheRead": 0.0125
+      },
+      "batch": {
+        "input": 0.125,
+        "output": 0.75
+      }
+    },
+    {
+      "id": "openai/gpt-chat-latest",
+      "name": "GPT Chat Latest",
+      "vendor": "OpenAI",
+      "context": 400000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 5,
+        "output": 30,
+        "cacheRead": 0.5,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "x-ai/grok-4.3",
+      "name": "Grok 4.3",
+      "vendor": "xAI",
+      "context": 1000000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "xAI",
+        "official": true,
+        "input": 1.25,
+        "output": 2.5,
+        "cacheRead": 0.2,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 200000,
+          "input": 2.5,
+          "output": 5,
+          "cacheRead": 0.4
+        }
+      ],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "mistralai/mistral-medium-3-5",
+      "name": "Mistral Medium 3.5",
+      "vendor": "Mistral AI",
+      "context": 262144,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Mistral",
+        "official": true,
+        "input": 1.5,
+        "output": 7.5,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": {
+        "input": 0.75,
+        "output": 3.75
+      }
+    },
+    {
+      "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "name": "Nemotron 3 Nano Omni (free)",
+      "vendor": "NVIDIA",
+      "context": 256000,
+      "free": true,
+      "check": "single",
+      "price": {
+        "provider": "Nvidia",
+        "official": true,
+        "input": 0,
+        "output": 0,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "qwen/qwen3.5-plus-20260420",
+      "name": "Qwen3.5 Plus 2026-04-20",
+      "vendor": "Qwen (Alibaba)",
+      "context": 1000000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Alibaba",
+        "official": true,
+        "input": 0.3,
+        "output": 1.8,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 256000,
+          "input": 0.375,
+          "output": 2.25,
+          "cacheRead": null
+        }
+      ],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "qwen/qwen3.6-flash",
+      "name": "Qwen3.6 Flash",
+      "vendor": "Qwen (Alibaba)",
+      "context": 1000000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Alibaba",
+        "official": true,
+        "input": 0.1875,
+        "output": 1.125,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 256000,
+          "input": 0.75,
+          "output": 3,
+          "cacheRead": null
+        }
+      ],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "qwen/qwen3.6-35b-a3b",
+      "name": "Qwen3.6 35B A3B",
+      "vendor": "Qwen (Alibaba)",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Ambient",
+        "official": false,
+        "input": 0.1,
+        "output": 0.88,
+        "cacheRead": 0.04,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": {
+        "provider": "Darkbloom",
+        "input": 0.05,
+        "output": 0.7,
+        "quantization": "fp4",
+        "discount": null
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "qwen/qwen3.6-27b",
+      "name": "Qwen3.6 27B",
+      "vendor": "Qwen (Alibaba)",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Alibaba",
+        "official": true,
+        "input": 0.45,
+        "output": 2.7,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": {
+        "provider": "Chutes",
+        "input": 0.249,
+        "output": 2.43,
+        "quantization": "fp8",
+        "discount": null
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "openai/gpt-5.5-pro",
+      "name": "GPT-5.5 Pro",
+      "vendor": "OpenAI",
+      "context": 1050000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 30,
+        "output": 180,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 272000,
+          "input": 60,
+          "output": 270,
+          "cacheRead": null
+        }
+      ],
+      "flex": null,
+      "batch": {
+        "input": 15,
+        "output": 90
+      }
+    },
+    {
+      "id": "openai/gpt-5.5",
+      "name": "GPT-5.5",
+      "vendor": "OpenAI",
+      "context": 1050000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 5,
+        "output": 30,
+        "cacheRead": 0.5,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 272000,
+          "input": 10,
+          "output": 45,
+          "cacheRead": 1
+        }
+      ],
+      "flex": {
+        "provider": "OpenAI",
+        "input": 2.5,
+        "output": 15,
+        "cacheRead": 0.25
+      },
+      "batch": {
+        "input": 2.5,
+        "output": 15
+      }
+    },
+    {
+      "id": "deepseek/deepseek-v4-pro",
+      "name": "DeepSeek V4 Pro 0423",
+      "vendor": "DeepSeek",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "SiliconFlow",
+        "official": false,
+        "input": 0.9,
+        "output": 1.7,
+        "cacheRead": 0.08,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": {
+        "provider": "Baidu",
+        "input": 0.31941,
+        "output": 0.63882,
+        "quantization": "fp8",
+        "discount": 0.811
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "deepseek/deepseek-v4-flash",
+      "name": "DeepSeek V4 Flash 0423",
+      "vendor": "DeepSeek",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Cohere",
+        "official": false,
+        "input": 0.07,
+        "output": 0.14,
+        "cacheRead": 0.014,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": {
+        "provider": "Baidu",
+        "input": 0.0539,
+        "output": 0.1078,
+        "quantization": "fp8",
+        "discount": 0.615
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "openai/gpt-5.4-image-2",
+      "name": "GPT-5.4 Image 2",
+      "vendor": "OpenAI",
+      "context": 272000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 8,
+        "output": 15,
+        "cacheRead": 2,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "moonshotai/kimi-k2.6",
+      "name": "Kimi K2.6",
+      "vendor": "Moonshot AI",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Moonshot AI",
+        "official": true,
+        "input": 0.95,
+        "output": 4,
+        "cacheRead": 0.16,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": {
+        "provider": "DigitalOcean",
+        "input": 0.57,
+        "output": 2.4,
+        "quantization": "unknown",
+        "discount": null
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "anthropic/claude-opus-4.7",
+      "name": "Claude Opus 4.7",
+      "vendor": "Anthropic",
+      "context": 1000000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Anthropic",
+        "official": true,
+        "input": 5,
+        "output": 25,
+        "cacheRead": 0.5,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": {
+        "input": 2.5,
+        "output": 12.5
+      }
+    },
+    {
+      "id": "z-ai/glm-5.1",
+      "name": "GLM 5.1",
+      "vendor": "Z.AI",
+      "context": 204800,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Z.AI",
+        "official": true,
+        "input": 1.4,
+        "output": 4.4,
+        "cacheRead": 0.26,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": {
+        "provider": "Chutes",
+        "input": 0.94,
+        "output": 2.95,
+        "quantization": "fp8",
+        "discount": null
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "google/gemma-4-26b-a4b-it",
+      "name": "Gemma 4 26B A4B ",
+      "vendor": "Google",
+      "context": 262144,
+      "free": false,
+      "check": "disputed",
+      "price": {
+        "provider": "Google",
+        "official": true,
+        "input": 0.15,
+        "output": 0.6,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": {
+        "provider": "Chutes",
+        "input": 0.032,
+        "output": 0.117,
+        "quantization": "fp4",
+        "discount": null
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "google/gemma-4-26b-a4b-it:free",
+      "name": "Gemma 4 26B A4B  (free)",
+      "vendor": "Google",
+      "context": 262144,
+      "free": true,
+      "check": "single",
+      "price": {
+        "provider": "Google AI Studio",
+        "official": true,
+        "input": 0,
+        "output": 0,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "google/gemma-4-31b-it",
+      "name": "Gemma 4 31B",
+      "vendor": "Google",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "KT",
+        "official": false,
+        "input": 0.1,
+        "output": 0.34,
+        "cacheRead": 0.1,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": {
+        "provider": "Chutes",
+        "input": 0.096,
+        "output": 0.296,
+        "quantization": "fp4",
+        "discount": 0.2
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "google/gemma-4-31b-it:free",
+      "name": "Gemma 4 31B (free)",
+      "vendor": "Google",
+      "context": 262144,
+      "free": true,
+      "check": "single",
+      "price": {
+        "provider": "Google AI Studio",
+        "official": true,
+        "input": 0,
+        "output": 0,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "qwen/qwen3.6-plus",
+      "name": "Qwen3.6 Plus",
+      "vendor": "Qwen (Alibaba)",
+      "context": 1000000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Alibaba",
+        "official": true,
+        "input": 0.325,
+        "output": 1.95,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 256000,
+          "input": 1.3,
+          "output": 3.9,
+          "cacheRead": null
+        }
+      ],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "z-ai/glm-5v-turbo",
+      "name": "GLM 5V Turbo",
+      "vendor": "Z.AI",
+      "context": 202752,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Z.AI",
+        "official": true,
+        "input": 1.2,
+        "output": 4,
+        "cacheRead": 0.24,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "x-ai/grok-4.20-multi-agent",
+      "name": "Grok 4.20 Multi-Agent",
+      "vendor": "xAI",
+      "context": 2000000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "xAI",
+        "official": true,
+        "input": 1.25,
+        "output": 2.5,
+        "cacheRead": 0.2,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 200000,
+          "input": 2.5,
+          "output": 5,
+          "cacheRead": 0.4
+        }
+      ],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "x-ai/grok-4.20",
+      "name": "Grok 4.20",
+      "vendor": "xAI",
+      "context": 2000000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "xAI",
+        "official": true,
+        "input": 1.25,
+        "output": 2.5,
+        "cacheRead": 0.2,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 200000,
+          "input": 2.5,
+          "output": 5,
+          "cacheRead": 0.4
+        }
+      ],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "rekaai/reka-edge",
+      "name": "Reka Edge",
+      "vendor": "rekaai",
+      "context": 16384,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Reka",
+        "official": true,
+        "input": 0.1,
+        "output": 0.1,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "minimax/minimax-m2.7",
+      "name": "MiniMax M2.7",
+      "vendor": "MiniMax",
+      "context": 196608,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Groq",
+        "official": false,
+        "input": 0.6,
+        "output": 1.8,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "openai/gpt-5.4-nano",
+      "name": "GPT-5.4 Nano",
+      "vendor": "OpenAI",
+      "context": 400000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 0.2,
+        "output": 1.25,
+        "cacheRead": 0.02,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": {
+        "provider": "OpenAI",
+        "input": 0.1,
+        "output": 0.625,
+        "cacheRead": 0.01
+      },
+      "batch": {
+        "input": 0.1,
+        "output": 0.625
+      }
+    },
+    {
+      "id": "openai/gpt-5.4-mini",
+      "name": "GPT-5.4 Mini",
+      "vendor": "OpenAI",
+      "context": 400000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 0.75,
+        "output": 4.5,
+        "cacheRead": 0.075,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": {
+        "provider": "OpenAI",
+        "input": 0.375,
+        "output": 2.25,
+        "cacheRead": 0.0375
+      },
+      "batch": {
+        "input": 0.375,
+        "output": 2.25
+      }
+    },
+    {
+      "id": "mistralai/mistral-small-2603",
+      "name": "Mistral Small 4",
+      "vendor": "Mistral AI",
+      "context": 262144,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Mistral",
+        "official": true,
+        "input": 0.15,
+        "output": 0.6,
+        "cacheRead": 0.015,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": {
+        "input": 0.075,
+        "output": 0.3
+      }
+    },
+    {
+      "id": "z-ai/glm-5-turbo",
+      "name": "GLM 5 Turbo",
+      "vendor": "Z.AI",
+      "context": 202752,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Z.AI",
+        "official": true,
+        "input": 1.2,
+        "output": 4,
+        "cacheRead": 0.24,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "nvidia/nemotron-3-super-120b-a12b",
+      "name": "Nemotron 3 Super",
+      "vendor": "NVIDIA",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "DeepInfra",
+        "official": false,
+        "input": 0.075,
+        "output": 0.4,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "bf16"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": {
+        "provider": "DeepInfra",
+        "input": 0.06,
+        "output": 0.32,
+        "cacheRead": null
+      },
+      "batch": null
+    },
+    {
+      "id": "bytedance-seed/seed-2.0-lite",
+      "name": "Seed-2.0-Lite",
+      "vendor": "ByteDance Seed",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Seed",
+        "official": true,
+        "input": 0.25,
+        "output": 2,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 128000,
+          "input": 0.5,
+          "output": 4,
+          "cacheRead": null
+        }
+      ],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "qwen/qwen3.5-9b",
+      "name": "Qwen3.5-9B",
+      "vendor": "Qwen (Alibaba)",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "PrimeIntellect",
+        "official": false,
+        "input": 0.085,
+        "output": 0.125,
+        "cacheRead": 0.0765,
+        "discount": null,
+        "quantization": "bf16"
+      },
+      "cheapestHost": {
+        "provider": "Darkbloom",
+        "input": 0.07644,
+        "output": 0.11172,
+        "quantization": "fp4",
+        "discount": null
+      },
+      "steps": [],
+      "flex": {
+        "provider": "PrimeIntellect",
+        "input": 0.041,
+        "output": 0.06,
+        "cacheRead": 0.037
+      },
+      "batch": null
+    },
+    {
+      "id": "openai/gpt-5.4-pro",
+      "name": "GPT-5.4 Pro",
+      "vendor": "OpenAI",
+      "context": 1050000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 30,
+        "output": 180,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 272000,
+          "input": 60,
+          "output": 270,
+          "cacheRead": null
+        }
+      ],
+      "flex": null,
+      "batch": {
+        "input": 15,
+        "output": 90
+      }
+    },
+    {
+      "id": "openai/gpt-5.4",
+      "name": "GPT-5.4",
+      "vendor": "OpenAI",
+      "context": 1050000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 2.5,
+        "output": 15,
+        "cacheRead": 0.25,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 272000,
+          "input": 5,
+          "output": 22.5,
+          "cacheRead": 0.5
+        }
+      ],
+      "flex": {
+        "provider": "OpenAI",
+        "input": 1.25,
+        "output": 7.5,
+        "cacheRead": 0.125
+      },
+      "batch": {
+        "input": 1.25,
+        "output": 7.5
+      }
+    },
+    {
+      "id": "google/gemini-3.1-flash-lite-preview",
+      "name": "Gemini 3.1 Flash Lite Preview",
+      "vendor": "Google",
+      "context": 1048576,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Google AI Studio",
+        "official": true,
+        "input": 0.25,
+        "output": 1.5,
+        "cacheRead": 0.025,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": {
+        "provider": "Google AI Studio",
+        "input": 0.125,
+        "output": 0.75,
+        "cacheRead": 0.0125
+      },
+      "batch": null
+    },
+    {
+      "id": "bytedance-seed/seed-2.0-mini",
+      "name": "Seed-2.0-Mini",
+      "vendor": "ByteDance Seed",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Seed",
+        "official": true,
+        "input": 0.1,
+        "output": 0.4,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 128000,
+          "input": 0.2,
+          "output": 0.8,
+          "cacheRead": null
+        }
+      ],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "google/gemini-3.1-flash-image-preview",
+      "name": "Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
+      "vendor": "Google",
+      "context": 65536,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Google AI Studio",
+        "official": true,
+        "input": 0.5,
+        "output": 3,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "qwen/qwen3.5-35b-a3b",
+      "name": "Qwen3.5-35B-A3B",
+      "vendor": "Qwen (Alibaba)",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Alibaba",
+        "official": true,
+        "input": 0.1625,
+        "output": 1.3,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": {
+        "provider": "Darkbloom",
+        "input": 0.065,
+        "output": 0.75,
+        "quantization": "fp4",
+        "discount": null
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "qwen/qwen3.5-27b",
+      "name": "Qwen3.5-27B",
+      "vendor": "Qwen (Alibaba)",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Alibaba",
+        "official": true,
+        "input": 0.195,
+        "output": 1.56,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": {
+        "provider": "Chutes",
+        "input": 0.18,
+        "output": 1.5,
+        "quantization": "fp8",
+        "discount": null
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "qwen/qwen3.5-122b-a10b",
+      "name": "Qwen3.5-122B-A10B",
+      "vendor": "Qwen (Alibaba)",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Alibaba",
+        "official": true,
+        "input": 0.26,
+        "output": 2.08,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "qwen/qwen3.5-flash-02-23",
+      "name": "Qwen3.5-Flash",
+      "vendor": "Qwen (Alibaba)",
+      "context": 1000000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Alibaba",
+        "official": true,
+        "input": 0.065,
+        "output": 0.26,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "google/gemini-3.1-pro-preview-customtools",
+      "name": "Gemini 3.1 Pro Preview Custom Tools",
+      "vendor": "Google",
+      "context": 1048576,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Google AI Studio",
+        "official": true,
+        "input": 2,
+        "output": 12,
+        "cacheRead": 0.2,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 200000,
+          "input": 4,
+          "output": 18,
+          "cacheRead": 0.4
+        }
+      ],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "openai/gpt-5.3-codex",
+      "name": "GPT-5.3-Codex",
+      "vendor": "OpenAI",
+      "context": 400000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 1.75,
+        "output": 14,
+        "cacheRead": 0.175,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "aion-labs/aion-2.0",
+      "name": "Aion-2.0",
+      "vendor": "aion-labs",
+      "context": 131072,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "AionLabs",
+        "official": true,
+        "input": 0.8,
+        "output": 1.6,
+        "cacheRead": 0.2,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "google/gemini-3.1-pro-preview",
+      "name": "Gemini 3.1 Pro Preview",
+      "vendor": "Google",
+      "context": 1048576,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Google AI Studio",
+        "official": true,
+        "input": 2,
+        "output": 12,
+        "cacheRead": 0.2,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": {
+        "provider": "Google",
+        "input": 2,
+        "output": 12,
+        "quantization": "unknown",
+        "discount": null
+      },
+      "steps": [
+        {
+          "fromPromptTokens": 200000,
+          "input": 4,
+          "output": 18,
+          "cacheRead": 0.4
+        }
+      ],
+      "flex": {
+        "provider": "Google AI Studio",
+        "input": 1,
+        "output": 6,
+        "cacheRead": 0.1
+      },
+      "batch": {
+        "input": 1,
+        "output": 6
+      }
+    },
+    {
+      "id": "anthropic/claude-sonnet-4.6",
+      "name": "Claude Sonnet 4.6",
+      "vendor": "Anthropic",
+      "context": 1000000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Anthropic",
+        "official": true,
+        "input": 3,
+        "output": 15,
+        "cacheRead": 0.3,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": {
+        "input": 1.5,
+        "output": 7.5
+      }
+    },
+    {
+      "id": "qwen/qwen3.5-plus-02-15",
+      "name": "Qwen3.5 Plus 2026-02-15",
+      "vendor": "Qwen (Alibaba)",
+      "context": 1000000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Alibaba",
+        "official": true,
+        "input": 0.26,
+        "output": 1.56,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 256000,
+          "input": 0.325,
+          "output": 1.95,
+          "cacheRead": null
+        }
+      ],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "qwen/qwen3.5-397b-a17b",
+      "name": "Qwen3.5 397B A17B",
+      "vendor": "Qwen (Alibaba)",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Alibaba",
+        "official": true,
+        "input": 0.39,
+        "output": 2.34,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "minimax/minimax-m2.5",
+      "name": "MiniMax M2.5",
+      "vendor": "MiniMax",
+      "context": 65536,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "DigitalOcean",
+        "official": false,
+        "input": 0.3,
+        "output": 1.2,
+        "cacheRead": 0.06,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "z-ai/glm-5",
+      "name": "GLM 5",
+      "vendor": "Z.AI",
+      "context": 204800,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Z.AI",
+        "official": true,
+        "input": 1,
+        "output": 3.2,
+        "cacheRead": 0.2,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": {
+        "provider": "StreamLake",
+        "input": 0.6,
+        "output": 1.92,
+        "quantization": "fp8",
+        "discount": 0.4
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "anthropic/claude-opus-4.6",
+      "name": "Claude Opus 4.6",
+      "vendor": "Anthropic",
+      "context": 1000000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Anthropic",
+        "official": true,
+        "input": 5,
+        "output": 25,
+        "cacheRead": 0.5,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": {
+        "input": 2.5,
+        "output": 12.5
+      }
+    },
+    {
+      "id": "qwen/qwen3-coder-next",
+      "name": "Qwen3 Coder Next",
+      "vendor": "Qwen (Alibaba)",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Parasail",
+        "official": false,
+        "input": 0.12,
+        "output": 0.8,
+        "cacheRead": 0.07,
+        "discount": null,
+        "quantization": "bf16"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "openrouter/free",
+      "name": "Free Models Router",
+      "vendor": "openrouter",
+      "context": 200000,
+      "free": true,
+      "check": "single",
+      "price": null,
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "moonshotai/kimi-k2.5",
+      "name": "Kimi K2.5",
+      "vendor": "Moonshot AI",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "SiliconFlow",
+        "official": false,
+        "input": 0.5,
+        "output": 2.5,
+        "cacheRead": 0.15,
+        "discount": null,
+        "quantization": "int4"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "writer/palmyra-x5",
+      "name": "Palmyra X5",
+      "vendor": "writer",
+      "context": 1040000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Amazon Bedrock",
+        "official": false,
+        "input": 0.6,
+        "output": 6,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "openai/gpt-audio",
+      "name": "GPT Audio",
+      "vendor": "OpenAI",
+      "context": 128000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 2.5,
+        "output": 10,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "openai/gpt-audio-mini",
+      "name": "GPT Audio Mini",
+      "vendor": "OpenAI",
+      "context": 128000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 0.6,
+        "output": 2.4,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "z-ai/glm-4.7-flash",
+      "name": "GLM 4.7 Flash",
+      "vendor": "Z.AI",
+      "context": 131072,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Cloudflare",
+        "official": false,
+        "input": 0.0605,
+        "output": 0.4,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "openai/gpt-5.2-codex",
+      "name": "GPT-5.2-Codex",
+      "vendor": "OpenAI",
+      "context": 400000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Azure",
+        "official": false,
+        "input": 1.75,
+        "output": 14,
+        "cacheRead": 0.175,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "z-ai/glm-4.7",
+      "name": "GLM 4.7",
+      "vendor": "Z.AI",
+      "context": 202752,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Z.AI",
+        "official": true,
+        "input": 0.6,
+        "output": 2.2,
+        "cacheRead": 0.11,
+        "discount": null,
+        "quantization": "fp4"
+      },
+      "cheapestHost": {
+        "provider": "DeepInfra",
+        "input": 0.4,
+        "output": 1.75,
+        "quantization": "fp4",
+        "discount": null
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "google/gemini-3-flash-preview",
+      "name": "Gemini 3 Flash Preview",
+      "vendor": "Google",
+      "context": 1048576,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Google AI Studio",
+        "official": true,
+        "input": 0.5,
+        "output": 3,
+        "cacheRead": 0.05,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": {
+        "provider": "Google",
+        "input": 0.5,
+        "output": 3,
+        "quantization": "unknown",
+        "discount": null
+      },
+      "steps": [],
+      "flex": {
+        "provider": "Google AI Studio",
+        "input": 0.25,
+        "output": 1.5,
+        "cacheRead": 0.025
+      },
+      "batch": {
+        "input": 0.25,
+        "output": 1.5
+      }
+    },
+    {
+      "id": "nvidia/nemotron-3-nano-30b-a3b",
+      "name": "Nemotron 3 Nano 30B A3B",
+      "vendor": "NVIDIA",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Nebius",
+        "official": false,
+        "input": 0.06,
+        "output": 0.24,
+        "cacheRead": 0.012,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "openai/gpt-5.2-pro",
+      "name": "GPT-5.2 Pro",
+      "vendor": "OpenAI",
+      "context": 400000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 21,
+        "output": 168,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": {
+        "input": 10.5,
+        "output": 84
+      }
+    },
+    {
+      "id": "openai/gpt-5.2",
+      "name": "GPT-5.2",
+      "vendor": "OpenAI",
+      "context": 400000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 1.75,
+        "output": 14,
+        "cacheRead": 0.175,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": {
+        "provider": "OpenAI",
+        "input": 0.875,
+        "output": 7,
+        "cacheRead": 0.0875
+      },
+      "batch": {
+        "input": 0.875,
+        "output": 7
+      }
+    },
+    {
+      "id": "relace/relace-search",
+      "name": "Relace Search",
+      "vendor": "relace",
+      "context": 256000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Relace",
+        "official": true,
+        "input": 1,
+        "output": 3,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "bf16"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "z-ai/glm-4.6v",
+      "name": "GLM 4.6V",
+      "vendor": "Z.AI",
+      "context": 131072,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Z.AI",
+        "official": true,
+        "input": 0.3,
+        "output": 0.9,
+        "cacheRead": 0.05,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "openai/gpt-5.1-codex-max",
+      "name": "GPT-5.1-Codex-Max",
+      "vendor": "OpenAI",
+      "context": 400000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Azure",
+        "official": false,
+        "input": 1.25,
+        "output": 10,
+        "cacheRead": 0.125,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "amazon/nova-2-lite-v1",
+      "name": "Nova 2 Lite",
+      "vendor": "Amazon",
+      "context": 1000000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Amazon Bedrock",
+        "official": true,
+        "input": 0.33,
+        "output": 2.75,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "mistralai/ministral-14b-2512",
+      "name": "Ministral 3 14B 2512",
+      "vendor": "Mistral AI",
+      "context": 262144,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Mistral",
+        "official": true,
+        "input": 0.2,
+        "output": 0.2,
+        "cacheRead": 0.02,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "mistralai/ministral-8b-2512",
+      "name": "Ministral 3 8B 2512",
+      "vendor": "Mistral AI",
+      "context": 262144,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Mistral",
+        "official": true,
+        "input": 0.15,
+        "output": 0.15,
+        "cacheRead": 0.015,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": {
+        "input": 0.075,
+        "output": 0.075
+      }
+    },
+    {
+      "id": "mistralai/ministral-3b-2512",
+      "name": "Ministral 3 3B 2512",
+      "vendor": "Mistral AI",
+      "context": 131072,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Mistral",
+        "official": true,
+        "input": 0.1,
+        "output": 0.1,
+        "cacheRead": 0.01,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "mistralai/mistral-large-2512",
+      "name": "Mistral Large 3 2512",
+      "vendor": "Mistral AI",
+      "context": 262144,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Mistral",
+        "official": true,
+        "input": 0.5,
+        "output": 1.5,
+        "cacheRead": 0.05,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": {
+        "input": 0.25,
+        "output": 0.75
+      }
+    },
+    {
+      "id": "deepseek/deepseek-v3.2",
+      "name": "DeepSeek V3.2",
+      "vendor": "DeepSeek",
+      "context": 163840,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Baidu",
+        "official": false,
+        "input": 0.28,
+        "output": 0.42,
+        "cacheRead": 0.028,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": {
+        "provider": "DeepInfra",
+        "input": 0.26,
+        "output": 0.38,
+        "quantization": "fp4",
+        "discount": null
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "anthropic/claude-opus-4.5",
+      "name": "Claude Opus 4.5",
+      "vendor": "Anthropic",
+      "context": 200000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Anthropic",
+        "official": true,
+        "input": 5,
+        "output": 25,
+        "cacheRead": 0.5,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": {
+        "input": 2.5,
+        "output": 12.5
+      }
+    },
+    {
+      "id": "google/gemini-3-pro-image-preview",
+      "name": "Nano Banana Pro (Gemini 3 Pro Image Preview)",
+      "vendor": "Google",
+      "context": 65536,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Google AI Studio",
+        "official": true,
+        "input": 2,
+        "output": 12,
+        "cacheRead": 0.2,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": {
+        "provider": "Google AI Studio",
+        "input": 1,
+        "output": 6,
+        "cacheRead": 0.1
+      },
+      "batch": null
+    },
+    {
+      "id": "openai/gpt-5.1",
+      "name": "GPT-5.1",
+      "vendor": "OpenAI",
+      "context": 400000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 1.25,
+        "output": 10,
+        "cacheRead": 0.125,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": {
+        "provider": "OpenAI",
+        "input": 0.625,
+        "output": 5,
+        "cacheRead": 0.0625
+      },
+      "batch": {
+        "input": 0.625,
+        "output": 5
+      }
+    },
+    {
+      "id": "openai/gpt-5.1-codex",
+      "name": "GPT-5.1-Codex",
+      "vendor": "OpenAI",
+      "context": 400000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Azure",
+        "official": false,
+        "input": 1.25,
+        "output": 10,
+        "cacheRead": 0.13,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "openai/gpt-5.1-codex-mini",
+      "name": "GPT-5.1-Codex-Mini",
+      "vendor": "OpenAI",
+      "context": 400000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Azure",
+        "official": false,
+        "input": 0.25,
+        "output": 2,
+        "cacheRead": 0.03,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "perplexity/sonar-pro-search",
+      "name": "Sonar Pro Search",
+      "vendor": "Perplexity",
+      "context": 200000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Perplexity",
+        "official": true,
+        "input": 3,
+        "output": 15,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "mistralai/voxtral-small-24b-2507",
+      "name": "Voxtral Small 24B 2507",
+      "vendor": "Mistral AI",
+      "context": 32768,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Mistral",
+        "official": true,
+        "input": 0.1,
+        "output": 0.3,
+        "cacheRead": 0.01,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "openai/gpt-oss-safeguard-20b",
+      "name": "gpt-oss-safeguard-20b",
+      "vendor": "OpenAI",
+      "context": 131072,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Groq",
+        "official": false,
+        "input": 0.17,
+        "output": 0.36,
+        "cacheRead": 0.09,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "anthropic/claude-haiku-4.5",
+      "name": "Claude Haiku 4.5",
+      "vendor": "Anthropic",
+      "context": 200000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Anthropic",
+        "official": true,
+        "input": 1,
+        "output": 5,
+        "cacheRead": 0.1,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": {
+        "input": 0.5,
+        "output": 2.5
+      }
+    },
+    {
+      "id": "qwen/qwen3-vl-8b-instruct",
+      "name": "Qwen3 VL 8B Instruct",
+      "vendor": "Qwen (Alibaba)",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Parasail",
+        "official": false,
+        "input": 0.25,
+        "output": 0.75,
+        "cacheRead": 0.12,
+        "discount": null,
+        "quantization": "bf16"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "google/gemini-2.5-flash-image",
+      "name": "Nano Banana (Gemini 2.5 Flash Image)",
+      "vendor": "Google",
+      "context": 32768,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Google",
+        "official": true,
+        "input": 0.3,
+        "output": 2.5,
+        "cacheRead": 0.03,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "qwen/qwen3-vl-30b-a3b-instruct",
+      "name": "Qwen3 VL 30B A3B Instruct",
+      "vendor": "Qwen (Alibaba)",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "DeepInfra",
+        "official": false,
+        "input": 0.15,
+        "output": 0.6,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "z-ai/glm-4.6",
+      "name": "GLM 4.6",
+      "vendor": "Z.AI",
+      "context": 202752,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Z.AI",
+        "official": true,
+        "input": 0.6,
+        "output": 2.2,
+        "cacheRead": 0.11,
+        "discount": null,
+        "quantization": "fp4"
+      },
+      "cheapestHost": {
+        "provider": "DeepInfra",
+        "input": 0.5,
+        "output": 2,
+        "quantization": "fp4",
+        "discount": null
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "anthropic/claude-sonnet-4.5",
+      "name": "Claude Sonnet 4.5",
+      "vendor": "Anthropic",
+      "context": 1000000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Amazon Bedrock",
+        "official": false,
+        "input": 3,
+        "output": 15,
+        "cacheRead": 0.3,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "deepseek/deepseek-v3.2-exp",
+      "name": "DeepSeek V3.2 Exp",
+      "vendor": "DeepSeek",
+      "context": 163840,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "SiliconFlow",
+        "official": false,
+        "input": 0.27,
+        "output": 0.41,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "thedrummer/cydonia-24b-v4.1",
+      "name": "Cydonia 24B V4.1",
+      "vendor": "thedrummer",
+      "context": 131072,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Parasail",
+        "official": false,
+        "input": 0.3,
+        "output": 0.5,
+        "cacheRead": 0.15,
+        "discount": null,
+        "quantization": "bf16"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "relace/relace-apply-3",
+      "name": "Relace Apply 3",
+      "vendor": "relace",
+      "context": 256000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Relace",
+        "official": true,
+        "input": 0.85,
+        "output": 1.25,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "qwen/qwen3-vl-235b-a22b-instruct",
+      "name": "Qwen3 VL 235B A22B Instruct",
+      "vendor": "Qwen (Alibaba)",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "DeepInfra",
+        "official": false,
+        "input": 0.2,
+        "output": 0.88,
+        "cacheRead": 0.11,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "deepseek/deepseek-v3.1-terminus",
+      "name": "DeepSeek V3.1 Terminus",
+      "vendor": "DeepSeek",
+      "context": 163840,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "SiliconFlow",
+        "official": false,
+        "input": 0.27,
+        "output": 1,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "qwen/qwen3-coder-flash",
+      "name": "Qwen3 Coder Flash",
+      "vendor": "Qwen (Alibaba)",
+      "context": 1000000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Alibaba",
+        "official": true,
+        "input": 0.195,
+        "output": 0.975,
+        "cacheRead": 0.039,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 32000,
+          "input": 0.325,
+          "output": 1.625,
+          "cacheRead": 0.065
+        },
+        {
+          "fromPromptTokens": 128000,
+          "input": 0.52,
+          "output": 2.6,
+          "cacheRead": 0.104
+        }
+      ],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "qwen/qwen3-next-80b-a3b-instruct",
+      "name": "Qwen3 Next 80B A3B Instruct",
+      "vendor": "Qwen (Alibaba)",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "DeepInfra",
+        "official": false,
+        "input": 0.09,
+        "output": 1.1,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": {
+        "provider": "DeepInfra",
+        "input": 0.072,
+        "output": 0.88,
+        "cacheRead": null
+      },
+      "batch": null
+    },
+    {
+      "id": "nousresearch/hermes-4-405b",
+      "name": "Hermes 4 405B",
+      "vendor": "nousresearch",
+      "context": 131072,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Nebius",
+        "official": false,
+        "input": 1,
+        "output": 3,
+        "cacheRead": 0.2,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "deepseek/deepseek-chat-v3.1",
+      "name": "DeepSeek V3.1",
+      "vendor": "DeepSeek",
+      "context": 163840,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "SiliconFlow",
+        "official": false,
+        "input": 0.27,
+        "output": 1,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": {
+        "provider": "DeepInfra",
+        "input": 0.25,
+        "output": 0.95,
+        "quantization": "fp4",
+        "discount": null
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "z-ai/glm-4.5v",
+      "name": "GLM 4.5V",
+      "vendor": "Z.AI",
+      "context": 65536,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Z.AI",
+        "official": true,
+        "input": 0.6,
+        "output": 1.8,
+        "cacheRead": 0.11,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "openai/gpt-5",
+      "name": "GPT-5",
+      "vendor": "OpenAI",
+      "context": 400000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 1.25,
+        "output": 10,
+        "cacheRead": 0.125,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "openai/gpt-5-mini",
+      "name": "GPT-5 Mini",
+      "vendor": "OpenAI",
+      "context": 400000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 0.25,
+        "output": 2,
+        "cacheRead": 0.025,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": {
+        "provider": "OpenAI",
+        "input": 0.125,
+        "output": 1,
+        "cacheRead": 0.0125
+      },
+      "batch": null
+    },
+    {
+      "id": "openai/gpt-5-nano",
+      "name": "GPT-5 Nano",
+      "vendor": "OpenAI",
+      "context": 400000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 0.05,
+        "output": 0.4,
+        "cacheRead": 0.005,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": {
+        "provider": "OpenAI",
+        "input": 0.025,
+        "output": 0.2,
+        "cacheRead": 0.0025
+      },
+      "batch": null
+    },
+    {
+      "id": "openai/gpt-oss-120b",
+      "name": "gpt-oss-120b",
+      "vendor": "OpenAI",
+      "context": 131072,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "DeepInfra",
+        "official": false,
+        "input": 0.037,
+        "output": 0.17,
+        "cacheRead": 0.0185,
+        "discount": null,
+        "quantization": "bf16"
+      },
+      "cheapestHost": {
+        "provider": "Near AI",
+        "input": 0.03,
+        "output": 0.15,
+        "quantization": "fp4",
+        "discount": null
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "openai/gpt-oss-20b",
+      "name": "gpt-oss-20b",
+      "vendor": "OpenAI",
+      "context": 131072,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "DeepInfra",
+        "official": false,
+        "input": 0.03,
+        "output": 0.14,
+        "cacheRead": 0.015,
+        "discount": null,
+        "quantization": "bf16"
+      },
+      "cheapestHost": {
+        "provider": "Darkbloom",
+        "input": 0.017,
+        "output": 0.085,
+        "quantization": "fp4",
+        "discount": null
+      },
+      "steps": [],
+      "flex": {
+        "provider": "DeepInfra",
+        "input": 0.024,
+        "output": 0.112,
+        "cacheRead": 0.012
+      },
+      "batch": null
+    },
+    {
+      "id": "anthropic/claude-opus-4.1",
+      "name": "Claude Opus 4.1",
+      "vendor": "Anthropic",
+      "context": 200000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Amazon Bedrock",
+        "official": false,
+        "input": 15,
+        "output": 75,
+        "cacheRead": 1.5,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "mistralai/codestral-2508",
+      "name": "Codestral 2508",
+      "vendor": "Mistral AI",
+      "context": 256000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Mistral",
+        "official": true,
+        "input": 0.3,
+        "output": 0.9,
+        "cacheRead": 0.03,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": {
+        "input": 0.15,
+        "output": 0.45
+      }
+    },
+    {
+      "id": "qwen/qwen3-coder-30b-a3b-instruct",
+      "name": "Qwen3 Coder 30B A3B Instruct",
+      "vendor": "Qwen (Alibaba)",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "SiliconFlow",
+        "official": false,
+        "input": 0.07,
+        "output": 0.28,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "name": "Qwen3 30B A3B Instruct 2507",
+      "vendor": "Qwen (Alibaba)",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "SiliconFlow",
+        "official": false,
+        "input": 0.09,
+        "output": 0.3,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "z-ai/glm-4.5",
+      "name": "GLM 4.5",
+      "vendor": "Z.AI",
+      "context": 131072,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Z.AI",
+        "official": true,
+        "input": 0.6,
+        "output": 2.2,
+        "cacheRead": 0.11,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "z-ai/glm-4.5-air",
+      "name": "GLM 4.5 Air",
+      "vendor": "Z.AI",
+      "context": 131072,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Z.AI",
+        "official": true,
+        "input": 0.2,
+        "output": 1.1,
+        "cacheRead": 0.03,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": {
+        "provider": "SiliconFlow",
+        "input": 0.14,
+        "output": 0.86,
+        "quantization": "fp8",
+        "discount": null
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "bytedance/ui-tars-1.5-7b",
+      "name": "UI-TARS 7B ",
+      "vendor": "bytedance",
+      "context": 128000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Parasail",
+        "official": false,
+        "input": 0.1,
+        "output": 0.2,
+        "cacheRead": 0.1,
+        "discount": null,
+        "quantization": "bf16"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "google/gemini-2.5-flash-lite",
+      "name": "Gemini 2.5 Flash Lite",
+      "vendor": "Google",
+      "context": 1048576,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Google AI Studio",
+        "official": true,
+        "input": 0.1,
+        "output": 0.4,
+        "cacheRead": 0.01,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": {
+        "provider": "Google AI Studio",
+        "input": 0.05,
+        "output": 0.2,
+        "cacheRead": 0.005
+      },
+      "batch": null
+    },
+    {
+      "id": "qwen/qwen3-235b-a22b-2507",
+      "name": "Qwen3 235B A22B Instruct 2507",
+      "vendor": "Qwen (Alibaba)",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "DeepInfra",
+        "official": false,
+        "input": 0.09,
+        "output": 0.55,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": {
+        "provider": "DeepInfra",
+        "input": 0.072,
+        "output": 0.44,
+        "cacheRead": null
+      },
+      "batch": null
+    },
+    {
+      "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
+      "name": "Uncensored",
+      "vendor": "cognitivecomputations",
+      "context": 128000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Venice",
+        "official": false,
+        "input": 0.2,
+        "output": 0.9,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "fp16"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "morph/morph-v3-large",
+      "name": "Morph V3 Large",
+      "vendor": "morph",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Morph",
+        "official": true,
+        "input": 0.9,
+        "output": 1.9,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": {
+        "input": 0.45,
+        "output": 0.95
+      }
+    },
+    {
+      "id": "morph/morph-v3-fast",
+      "name": "Morph V3 Fast",
+      "vendor": "morph",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Morph",
+        "official": true,
+        "input": 0.8,
+        "output": 1.2,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": {
+        "input": 0.4,
+        "output": 0.6
+      }
+    },
+    {
+      "id": "mistralai/mistral-small-3.2-24b-instruct",
+      "name": "Mistral Small 3.2 24B",
+      "vendor": "Mistral AI",
+      "context": 131072,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "DeepInfra",
+        "official": false,
+        "input": 0.075,
+        "output": 0.2,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": {
+        "provider": "DeepInfra",
+        "input": 0.06,
+        "output": 0.16,
+        "cacheRead": null
+      },
+      "batch": null
+    },
+    {
+      "id": "deepseek/deepseek-r1-0528",
+      "name": "R1 0528",
+      "vendor": "DeepSeek",
+      "context": 163840,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "SiliconFlow",
+        "official": false,
+        "input": 0.5,
+        "output": 2.18,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": {
+        "provider": "DeepInfra",
+        "input": 0.5,
+        "output": 2.15,
+        "quantization": "fp4",
+        "discount": null
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "meta-llama/llama-guard-4-12b",
+      "name": "Llama Guard 4 12B",
+      "vendor": "Meta",
+      "context": 163840,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "DeepInfra",
+        "official": false,
+        "input": 0.18,
+        "output": 0.18,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "bf16"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": {
+        "provider": "DeepInfra",
+        "input": 0.144,
+        "output": 0.144,
+        "cacheRead": null
+      },
+      "batch": null
+    },
+    {
+      "id": "qwen/qwen3-30b-a3b",
+      "name": "Qwen3 30B A3B",
+      "vendor": "Qwen (Alibaba)",
+      "context": 40960,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "DeepInfra",
+        "official": false,
+        "input": 0.12,
+        "output": 0.5,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": {
+        "provider": "DeepInfra",
+        "input": 0.096,
+        "output": 0.4,
+        "cacheRead": null
+      },
+      "batch": null
+    },
+    {
+      "id": "qwen/qwen3-14b",
+      "name": "Qwen3 14B",
+      "vendor": "Qwen (Alibaba)",
+      "context": 40960,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "DeepInfra",
+        "official": false,
+        "input": 0.12,
+        "output": 0.24,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": {
+        "provider": "DeepInfra",
+        "input": 0.096,
+        "output": 0.192,
+        "cacheRead": null
+      },
+      "batch": null
+    },
+    {
+      "id": "qwen/qwen3-32b",
+      "name": "Qwen3 32B",
+      "vendor": "Qwen (Alibaba)",
+      "context": 131072,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "DeepInfra",
+        "official": false,
+        "input": 0.08,
+        "output": 0.28,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": {
+        "provider": "DeepInfra",
+        "input": 0.064,
+        "output": 0.224,
+        "cacheRead": null
+      },
+      "batch": null
+    },
+    {
+      "id": "openai/gpt-4.1",
+      "name": "GPT-4.1",
+      "vendor": "OpenAI",
+      "context": 1047576,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 2,
+        "output": 8,
+        "cacheRead": 0.5,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": {
+        "input": 1,
+        "output": 4
+      }
+    },
+    {
+      "id": "openai/gpt-4.1-mini",
+      "name": "GPT-4.1 Mini",
+      "vendor": "OpenAI",
+      "context": 1047576,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 0.4,
+        "output": 1.6,
+        "cacheRead": 0.1,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": {
+        "input": 0.2,
+        "output": 0.8
+      }
+    },
+    {
+      "id": "openai/gpt-4.1-nano",
+      "name": "GPT-4.1 Nano",
+      "vendor": "OpenAI",
+      "context": 1047576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Azure",
+        "official": false,
+        "input": 0.1,
+        "output": 0.4,
+        "cacheRead": 0.03,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "meta-llama/llama-4-maverick",
+      "name": "Llama 4 Maverick",
+      "vendor": "Meta",
+      "context": 524288,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Parasail",
+        "official": false,
+        "input": 0.35,
+        "output": 1,
+        "cacheRead": 0.17,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "meta-llama/llama-4-scout",
+      "name": "Llama 4 Scout",
+      "vendor": "Meta",
+      "context": 1310720,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "DeepInfra",
+        "official": false,
+        "input": 0.1,
+        "output": 0.3,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": {
+        "provider": "DeepInfra",
+        "input": 0.08,
+        "output": 0.24,
+        "cacheRead": null
+      },
+      "batch": null
+    },
+    {
+      "id": "deepseek/deepseek-chat-v3-0324",
+      "name": "DeepSeek V3 0324",
+      "vendor": "DeepSeek",
+      "context": 163840,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "SiliconFlow",
+        "official": false,
+        "input": 0.25,
+        "output": 1,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "mistralai/mistral-small-3.1-24b-instruct",
+      "name": "Mistral Small 3.1 24B",
+      "vendor": "Mistral AI",
+      "context": 128000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Cloudflare",
+        "official": false,
+        "input": 0.351,
+        "output": 0.555,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "google/gemma-3-4b-it",
+      "name": "Gemma 3 4B",
+      "vendor": "Google",
+      "context": 131072,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Parasail",
+        "official": false,
+        "input": 0.04,
+        "output": 0.05,
+        "cacheRead": 0.02,
+        "discount": null,
+        "quantization": "bf16"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "google/gemma-3-12b-it",
+      "name": "Gemma 3 12B",
+      "vendor": "Google",
+      "context": 131072,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "DeepInfra",
+        "official": false,
+        "input": 0.05,
+        "output": 0.15,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "bf16"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": {
+        "provider": "DeepInfra",
+        "input": 0.04,
+        "output": 0.12,
+        "cacheRead": null
+      },
+      "batch": null
+    },
+    {
+      "id": "cohere/command-a",
+      "name": "Command A",
+      "vendor": "Cohere",
+      "context": 256000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Cohere",
+        "official": true,
+        "input": 2.5,
+        "output": 10,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "rekaai/reka-flash-3",
+      "name": "Reka Flash 3",
+      "vendor": "rekaai",
+      "context": 65536,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Reka",
+        "official": true,
+        "input": 0.1,
+        "output": 0.2,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "google/gemma-3-27b-it",
+      "name": "Gemma 3 27B",
+      "vendor": "Google",
+      "context": 131072,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "DeepInfra",
+        "official": false,
+        "input": 0.08,
+        "output": 0.16,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": {
+        "provider": "DeepInfra",
+        "input": 0.064,
+        "output": 0.128,
+        "cacheRead": null
+      },
+      "batch": null
+    },
+    {
+      "id": "thedrummer/skyfall-36b-v2",
+      "name": "Skyfall 36B V2",
+      "vendor": "thedrummer",
+      "context": 32768,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Parasail",
+        "official": false,
+        "input": 0.55,
+        "output": 0.8,
+        "cacheRead": 0.25,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "perplexity/sonar-reasoning-pro",
+      "name": "Sonar Reasoning Pro",
+      "vendor": "Perplexity",
+      "context": 128000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Perplexity",
+        "official": true,
+        "input": 2,
+        "output": 8,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "perplexity/sonar-pro",
+      "name": "Sonar Pro",
+      "vendor": "Perplexity",
+      "context": 200000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Perplexity",
+        "official": true,
+        "input": 3,
+        "output": 15,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "perplexity/sonar-deep-research",
+      "name": "Sonar Deep Research",
+      "vendor": "Perplexity",
+      "context": 128000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Perplexity",
+        "official": true,
+        "input": 2,
+        "output": 8,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "aion-labs/aion-rp-llama-3.1-8b",
+      "name": "Aion-RP 1.0 (8B)",
+      "vendor": "aion-labs",
+      "context": 32768,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "AionLabs",
+        "official": true,
+        "input": 0.8,
+        "output": 1.6,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "qwen/qwen2.5-vl-72b-instruct",
+      "name": "Qwen2.5 VL 72B Instruct",
+      "vendor": "Qwen (Alibaba)",
+      "context": 128000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Parasail",
+        "official": false,
+        "input": 0.8,
+        "output": 1,
+        "cacheRead": 0.4,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "qwen/qwen-plus",
+      "name": "Qwen-Plus",
+      "vendor": "Qwen (Alibaba)",
+      "context": 1000000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Alibaba",
+        "official": true,
+        "input": 0.26,
+        "output": 0.78,
+        "cacheRead": 0.052,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 256000,
+          "input": 0.78,
+          "output": 2.34,
+          "cacheRead": 0.156
+        }
+      ],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "mistralai/mistral-small-24b-instruct-2501",
+      "name": "Mistral Small 3",
+      "vendor": "Mistral AI",
+      "context": 32768,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "DeepInfra",
+        "official": false,
+        "input": 0.05,
+        "output": 0.08,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": {
+        "provider": "DeepInfra",
+        "input": 0.04,
+        "output": 0.064,
+        "cacheRead": null
+      },
+      "batch": null
+    },
+    {
+      "id": "perplexity/sonar",
+      "name": "Sonar",
+      "vendor": "Perplexity",
+      "context": 127072,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Perplexity",
+        "official": true,
+        "input": 1,
+        "output": 1,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "microsoft/phi-4",
+      "name": "Phi 4",
+      "vendor": "Microsoft",
+      "context": 16384,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "DeepInfra",
+        "official": false,
+        "input": 0.07,
+        "output": 0.14,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "bf16"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": {
+        "provider": "DeepInfra",
+        "input": 0.056,
+        "output": 0.112,
+        "cacheRead": null
+      },
+      "batch": null
+    },
+    {
+      "id": "deepseek/deepseek-chat",
+      "name": "DeepSeek V3",
+      "vendor": "DeepSeek",
+      "context": 163840,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "StreamLake",
+        "official": false,
+        "input": 0.2574,
+        "output": 1.0287,
+        "cacheRead": null,
+        "discount": 0.1,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "cohere/command-r7b-12-2024",
+      "name": "Command R7B (12-2024)",
+      "vendor": "Cohere",
+      "context": 128000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Cohere",
+        "official": true,
+        "input": 0.0375,
+        "output": 0.15,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "meta-llama/llama-3.3-70b-instruct",
+      "name": "Llama 3.3 70B Instruct",
+      "vendor": "Meta",
+      "context": 131072,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "AkashML",
+        "official": false,
+        "input": 0.2,
+        "output": 0.52,
+        "cacheRead": 0.1,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "amazon/nova-lite-v1",
+      "name": "Nova Lite 1.0",
+      "vendor": "Amazon",
+      "context": 300000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Amazon Bedrock",
+        "official": true,
+        "input": 0.06,
+        "output": 0.24,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "amazon/nova-micro-v1",
+      "name": "Nova Micro 1.0",
+      "vendor": "Amazon",
+      "context": 128000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Amazon Bedrock",
+        "official": true,
+        "input": 0.035,
+        "output": 0.14,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "amazon/nova-pro-v1",
+      "name": "Nova Pro 1.0",
+      "vendor": "Amazon",
+      "context": 300000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Amazon Bedrock",
+        "official": true,
+        "input": 0.8,
+        "output": 3.2,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "openai/gpt-4o-2024-11-20",
+      "name": "GPT-4o (2024-11-20)",
+      "vendor": "OpenAI",
+      "context": 128000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 2.5,
+        "output": 10,
+        "cacheRead": 1.25,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "qwen/qwen-2.5-coder-32b-instruct",
+      "name": "Qwen2.5 Coder 32B Instruct",
+      "vendor": "Qwen (Alibaba)",
+      "context": 32768,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Cloudflare",
+        "official": false,
+        "input": 0.66,
+        "output": 1,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "thedrummer/unslopnemo-12b",
+      "name": "UnslopNemo 12B",
+      "vendor": "thedrummer",
+      "context": 1024000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Parasail",
+        "official": false,
+        "input": 0.4,
+        "output": 0.4,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "bf16"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "meta-llama/llama-3.2-3b-instruct",
+      "name": "Llama 3.2 3B Instruct",
+      "vendor": "Meta",
+      "context": 131072,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Parasail",
+        "official": false,
+        "input": 0.05,
+        "output": 0.33,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "bf16"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "qwen/qwen-2.5-72b-instruct",
+      "name": "Qwen2.5 72B Instruct",
+      "vendor": "Qwen (Alibaba)",
+      "context": 32768,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "DeepInfra",
+        "official": false,
+        "input": 0.36,
+        "output": 0.4,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": {
+        "provider": "DeepInfra",
+        "input": 0.288,
+        "output": 0.32,
+        "cacheRead": null
+      },
+      "batch": null
+    },
+    {
+      "id": "cohere/command-r-08-2024",
+      "name": "Command R (08-2024)",
+      "vendor": "Cohere",
+      "context": 128000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Cohere",
+        "official": true,
+        "input": 0.15,
+        "output": 0.6,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "cohere/command-r-plus-08-2024",
+      "name": "Command R+ (08-2024)",
+      "vendor": "Cohere",
+      "context": 128000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Cohere",
+        "official": true,
+        "input": 2.5,
+        "output": 10,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "sao10k/l3-lunaris-8b",
+      "name": "Llama 3 8B Lunaris",
+      "vendor": "sao10k",
+      "context": 8192,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Parasail",
+        "official": false,
+        "input": 0.04,
+        "output": 0.05,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "bf16"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "openai/gpt-4o-2024-08-06",
+      "name": "GPT-4o (2024-08-06)",
+      "vendor": "OpenAI",
+      "context": 128000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 2.5,
+        "output": 10,
+        "cacheRead": 1.25,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "meta-llama/llama-3.1-70b-instruct",
+      "name": "Llama 3.1 70B Instruct",
+      "vendor": "Meta",
+      "context": 131072,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Amazon Bedrock",
+        "official": false,
+        "input": 0.72,
+        "output": 0.72,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "meta-llama/llama-3.1-8b-instruct",
+      "name": "Llama 3.1 8B Instruct",
+      "vendor": "Meta",
+      "context": 131072,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "DeepInfra",
+        "official": false,
+        "input": 0.02,
+        "output": 0.04,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "mistralai/mistral-nemo",
+      "name": "Mistral Nemo",
+      "vendor": "Mistral AI",
+      "context": 131072,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "DeepInfra",
+        "official": false,
+        "input": 0.029,
+        "output": 0.03,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": {
+        "provider": "Io Net",
+        "input": 0.01748,
+        "output": 0.0228,
+        "quantization": "fp8",
+        "discount": 0.24
+      },
+      "steps": [],
+      "flex": {
+        "provider": "DeepInfra",
+        "input": 0.0232,
+        "output": 0.024,
+        "cacheRead": null
+      },
+      "batch": null
+    },
+    {
+      "id": "openai/gpt-4o-mini",
+      "name": "GPT-4o-mini",
+      "vendor": "OpenAI",
+      "context": 128000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 0.15,
+        "output": 0.6,
+        "cacheRead": 0.075,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": {
+        "input": 0.075,
+        "output": 0.3
+      }
+    },
+    {
+      "id": "openai/gpt-4o-mini-2024-07-18",
+      "name": "GPT-4o-mini (2024-07-18)",
+      "vendor": "OpenAI",
+      "context": 128000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 0.15,
+        "output": 0.6,
+        "cacheRead": 0.075,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "google/gemma-2-27b-it",
+      "name": "Gemma 2 27B",
+      "vendor": "Google",
+      "context": 8192,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "NextBit",
+        "official": false,
+        "input": 0.65,
+        "output": 0.65,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "int4"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "openai/gpt-4o",
+      "name": "GPT-4o",
+      "vendor": "OpenAI",
+      "context": 128000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 2.5,
+        "output": 10,
+        "cacheRead": 1.25,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": {
+        "input": 1.25,
+        "output": 5
+      }
+    },
+    {
+      "id": "openai/gpt-4o-2024-05-13",
+      "name": "GPT-4o (2024-05-13)",
+      "vendor": "OpenAI",
+      "context": 128000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Azure",
+        "official": false,
+        "input": 5,
+        "output": 15,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "gryphe/mythomax-l2-13b",
+      "name": "MythoMax 13B",
+      "vendor": "gryphe",
+      "context": 4096,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Parasail",
+        "official": false,
+        "input": 0.08,
+        "output": 0.11,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "fp16"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "openai/gpt-6.1-terra-pro",
+      "name": "GPT-6.1 Terra Pro",
+      "vendor": "OpenAI",
+      "context": 1050000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 1,
+        "output": 5,
+        "cacheRead": 0.05,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 272000,
+          "input": 2,
+          "output": 7.5,
+          "cacheRead": 0.1
+        }
+      ],
+      "flex": {
+        "provider": "OpenAI",
+        "input": 0.5,
+        "output": 2.5,
+        "cacheRead": 0.025
+      },
+      "batch": {
+        "input": 0.5,
+        "output": 2.5
+      }
+    },
+    {
+      "id": "openai/gpt-6.1-terra",
+      "name": "GPT-6.1 Terra",
+      "vendor": "OpenAI",
+      "context": 1050000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 1,
+        "output": 5,
+        "cacheRead": 0.05,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 272000,
+          "input": 2,
+          "output": 7.5,
+          "cacheRead": 0.1
+        }
+      ],
+      "flex": {
+        "provider": "OpenAI",
+        "input": 0.5,
+        "output": 2.5,
+        "cacheRead": 0.025
+      },
+      "batch": {
+        "input": 0.5,
+        "output": 2.5
+      }
+    },
+    {
+      "id": "prism-ml/ternary-bonsai-2-9b",
+      "name": "Ternary Bonsai 2 9B",
+      "vendor": "prism-ml",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Darkbloom",
+        "official": false,
+        "input": 0.08,
+        "output": 0.13,
+        "cacheRead": 0.04,
+        "discount": null,
+        "quantization": "int4"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "particle-ai/particle-1",
+      "name": "Particle-1",
+      "vendor": "particle-ai",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Particle AI",
+        "official": true,
+        "input": 0.07,
+        "output": 0.5,
+        "cacheRead": 0.03,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "z-ai/glm-5.3-flashx-legal",
+      "name": "GLM 5.3 FlashX Legal",
+      "vendor": "Z.AI",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Z.AI",
+        "official": true,
+        "input": 0.37,
+        "output": 1.25,
+        "cacheRead": 0.075,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "tencent/hy4",
+      "name": "Hy4",
+      "vendor": "Tencent",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Tencent",
+        "official": true,
+        "input": 0.417,
+        "output": 1.2505,
+        "cacheRead": 0.021,
+        "discount": 0.5,
+        "quantization": "fp4"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "ricursiveai/ripple-65b-preview",
+      "name": "Ripple 65B Preview",
+      "vendor": "ricursiveai",
+      "context": 131072,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Together",
+        "official": false,
+        "input": 0.2,
+        "output": 0.6,
+        "cacheRead": 0.02,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "google/gemini-omni-1.2-flash",
+      "name": "Gemini Omni 1.2 Flash",
+      "vendor": "Google",
+      "context": 131072,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Google AI Studio",
+        "official": true,
+        "input": 1.5,
+        "output": 9,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "google/gemini-omni-1.1-flash",
+      "name": "Gemini Omni 1.1 Flash",
+      "vendor": "Google",
+      "context": 131072,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Google AI Studio",
+        "official": true,
+        "input": 1.5,
+        "output": 9,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "liquid/lfm-3-1.7b",
+      "name": "LFM3-1.7B",
+      "vendor": "liquid",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Liquid",
+        "official": true,
+        "input": 0.08,
+        "output": 0.2,
+        "cacheRead": 0.02,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "liquid/lfm-3-1.7b:free",
+      "name": "LFM3-1.7B (free)",
+      "vendor": "liquid",
+      "context": 262144,
+      "free": true,
+      "check": "single",
+      "price": {
+        "provider": "Liquid",
+        "official": true,
+        "input": 0,
+        "output": 0,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "anthropic/claude-fable-5.2",
+      "name": "Claude Fable 5.2",
+      "vendor": "Anthropic",
+      "context": 1000000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Anthropic",
+        "official": true,
+        "input": 8,
+        "output": 40,
+        "cacheRead": 0.2,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": {
+        "input": 4,
+        "output": 20
+      }
+    },
+    {
+      "id": "meta/muse-ember",
+      "name": "Muse Ember",
+      "vendor": "Meta",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Meta",
+        "official": true,
+        "input": 0.1,
+        "output": 0.5,
+        "cacheRead": 0.004,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "baidu/ernie-5.5-flash-preview",
+      "name": "ERNIE-5.5-Flash-Preview",
+      "vendor": "baidu",
+      "context": 1024000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Baidu",
+        "official": true,
+        "input": 0.28,
+        "output": 1.13,
+        "cacheRead": 0.028,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "baidu/ernie-light-dt-1.0-intl",
+      "name": "ERNIE-Light-DT-1.0",
+      "vendor": "baidu",
+      "context": 1024000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Baidu",
+        "official": true,
+        "input": 1.13,
+        "output": 3.94,
+        "cacheRead": 0.113,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "google/gemini-4-carbon",
+      "name": "Gemini 4 Carbon",
+      "vendor": "Google",
+      "context": 1048576,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Google AI Studio",
+        "official": true,
+        "input": 4,
+        "output": 20,
+        "cacheRead": 0.2,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": {
+        "provider": "Google AI Studio",
+        "input": 2,
+        "output": 10,
+        "cacheRead": 0.1
+      },
+      "batch": {
+        "input": 2,
+        "output": 10
+      }
+    },
+    {
+      "id": "kt/midm-k-3.0-pro",
+      "name": "Mi:dm K 3.0 Pro",
+      "vendor": "kt",
+      "context": 261795,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "KT",
+        "official": true,
+        "input": 0.2,
+        "output": 0.8,
+        "cacheRead": 0.04,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "motif-technologies/motif-3",
+      "name": "Motif 3",
+      "vendor": "motif-technologies",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "KT",
+        "official": false,
+        "input": 0.3,
+        "output": 1.2,
+        "cacheRead": 0.06,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "google/gemini-4-hydrogen",
+      "name": "Gemini 4 Hydrogen",
+      "vendor": "Google",
+      "context": 1048576,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Google AI Studio",
+        "official": true,
+        "input": 1.5,
+        "output": 7.5,
+        "cacheRead": 0.075,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": {
+        "provider": "Google",
+        "input": 1.5,
+        "output": 7.5,
+        "quantization": "unknown",
+        "discount": null
+      },
+      "steps": [],
+      "flex": {
+        "provider": "Google AI Studio",
+        "input": 0.75,
+        "output": 3.75,
+        "cacheRead": 0.0375
+      },
+      "batch": {
+        "input": 0.75,
+        "output": 3.75
+      }
+    },
+    {
+      "id": "thinkingmachines/inkling-2-small",
+      "name": "Inkling 2 Small",
+      "vendor": "thinkingmachines",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Cloudflare",
+        "official": false,
+        "input": 0.15,
+        "output": 0.5,
+        "cacheRead": 0.03,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "qwen/qwen4-max",
+      "name": "Qwen4 Max",
+      "vendor": "Qwen (Alibaba)",
+      "context": 1000000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Alibaba",
+        "official": true,
+        "input": 1.425,
+        "output": 4.275,
+        "cacheRead": 0.07125,
+        "discount": 0.05,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "tencent/hy4-flash",
+      "name": "Hy4 flash",
+      "vendor": "Tencent",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Tencent",
+        "official": true,
+        "input": 0.07,
+        "output": 0.281,
+        "cacheRead": 0.003,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": {
+        "provider": "Pearl Research",
+        "input": 0.05,
+        "output": 0.2,
+        "quantization": "fp8",
+        "discount": null
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "openai/gpt-6.2-astra-pro",
+      "name": "GPT-6.2 Astra Pro",
+      "vendor": "OpenAI",
+      "context": 1050000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 8,
+        "output": 40,
+        "cacheRead": 0.4,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 272000,
+          "input": 16,
+          "output": 60,
+          "cacheRead": 0.8
+        }
+      ],
+      "flex": null,
+      "batch": {
+        "input": 4,
+        "output": 20
+      }
+    },
+    {
+      "id": "openai/gpt-6.2-astra",
+      "name": "GPT-6.2 Astra",
+      "vendor": "OpenAI",
+      "context": 1050000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 8,
+        "output": 40,
+        "cacheRead": 0.4,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 272000,
+          "input": 16,
+          "output": 60,
+          "cacheRead": 0.8
+        }
+      ],
+      "flex": null,
+      "batch": {
+        "input": 4,
+        "output": 20
+      }
+    },
+    {
+      "id": "openai/gpt-6.2-sol-pro",
+      "name": "GPT-6.2 Sol Pro",
+      "vendor": "OpenAI",
+      "context": 1050000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 2,
+        "output": 10,
+        "cacheRead": 0.1,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 272000,
+          "input": 4,
+          "output": 15,
+          "cacheRead": 0.2
+        }
+      ],
+      "flex": null,
+      "batch": {
+        "input": 1,
+        "output": 5
+      }
+    },
+    {
+      "id": "openai/gpt-6.2-sol",
+      "name": "GPT-6.2 Sol",
+      "vendor": "OpenAI",
+      "context": 1050000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 2,
+        "output": 10,
+        "cacheRead": 0.1,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 272000,
+          "input": 4,
+          "output": 15,
+          "cacheRead": 0.2
+        }
+      ],
+      "flex": null,
+      "batch": {
+        "input": 1,
+        "output": 5
+      }
+    },
+    {
+      "id": "google/gemini-4-neon",
+      "name": "Gemini 4 Neon",
+      "vendor": "Google",
+      "context": 1048576,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Google AI Studio",
+        "official": true,
+        "input": 3,
+        "output": 15,
+        "cacheRead": 0.15,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": {
+        "provider": "Google",
+        "input": 3,
+        "output": 15,
+        "quantization": "unknown",
+        "discount": null
+      },
+      "steps": [],
+      "flex": {
+        "provider": "Google AI Studio",
+        "input": 1.5,
+        "output": 7.5,
+        "cacheRead": 0.075
+      },
+      "batch": {
+        "input": 1.5,
+        "output": 7.5
+      }
+    },
+    {
+      "id": "mistralai/pixtral-large-2502",
+      "name": "Pixtral Large 2502",
+      "vendor": "Mistral AI",
+      "context": 128000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Amazon Bedrock",
+        "official": false,
+        "input": 2,
+        "output": 6,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "thinkingmachines/inkling-2-mini",
+      "name": "Inkling 2 Mini",
+      "vendor": "thinkingmachines",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Chutes",
+        "official": false,
+        "input": 0.0241,
+        "output": 0.0965,
+        "cacheRead": 0.011399,
+        "discount": null,
+        "quantization": "fp4"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "radixark/daisyrose-27b",
+      "name": "DaisyRose 27B",
+      "vendor": "radixark",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "DeepInfra",
+        "official": false,
+        "input": 0.15,
+        "output": 1.875,
+        "cacheRead": 0.0375,
+        "discount": 0.25,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "upstage/solar-mini-4-5",
+      "name": "Solar Mini 4.5",
+      "vendor": "upstage",
+      "context": 524288,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Upstage",
+        "official": true,
+        "input": 0.01,
+        "output": 0.04,
+        "cacheRead": 0.001,
+        "discount": 0.9,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "upstage/solar-pro-4-contributor",
+      "name": "Solar Pro 4 Contributor",
+      "vendor": "upstage",
+      "context": 524288,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Upstage",
+        "official": true,
+        "input": 0.09,
+        "output": 0.36,
+        "cacheRead": 0.018,
+        "discount": 0.7,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "xiaomi/mimo-v2.6-flash-mopd",
+      "name": "MiMo-V2.6-Flash-MOPD",
+      "vendor": "Xiaomi",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Featherless",
+        "official": false,
+        "input": 0.5,
+        "output": 1,
+        "cacheRead": 0.05,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "tngtech/deepseek-r1t2-chimera",
+      "name": "DeepSeek R1T2 Chimera",
+      "vendor": "tngtech",
+      "context": 131072,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Featherless",
+        "official": false,
+        "input": 1,
+        "output": 2.625,
+        "cacheRead": 0.02,
+        "discount": null,
+        "quantization": "fp4"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "inclusionai/lingsante-3.1-air-vl",
+      "name": "LingSante 3.1 Air VL",
+      "vendor": "inclusionai",
+      "context": 131072,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "DeepInfra",
+        "official": false,
+        "input": 0.12,
+        "output": 0.36,
+        "cacheRead": 0.024,
+        "discount": null,
+        "quantization": "fp4"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "inclusionai/ling-3.2-flash",
+      "name": "Ling 3.2 Flash",
+      "vendor": "inclusionai",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "DeepInfra",
+        "official": false,
+        "input": 0.3,
+        "output": 0.9,
+        "cacheRead": 0.06,
+        "discount": null,
+        "quantization": "bf16"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "stepfun/step-5",
+      "name": "Step 5",
+      "vendor": "StepFun",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "StepFun",
+        "official": true,
+        "input": 1,
+        "output": 2.7,
+        "cacheRead": 0.1,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "inclusionai/ling-3.2-air",
+      "name": "Ling 3.2 Air",
+      "vendor": "inclusionai",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Featherless",
+        "official": false,
+        "input": 0.5,
+        "output": 1,
+        "cacheRead": 0.05,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "amazon/ergo-1.0",
+      "name": "Amazon Ergo",
+      "vendor": "Amazon",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Amazon Bedrock",
+        "official": true,
+        "input": 1,
+        "output": 3,
+        "cacheRead": 0.03,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": {
+        "provider": "Chutes",
+        "input": 0.765,
+        "output": 2.385,
+        "quantization": "mxfp4",
+        "discount": 0.1
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "scaledown/toolcall:free",
+      "name": "Toolcall (free)",
+      "vendor": "scaledown",
+      "context": 1000000,
+      "free": true,
+      "check": "single",
+      "price": {
+        "provider": "ScaleDown",
+        "official": true,
+        "input": 0,
+        "output": 0,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "recursive/flint-v1.1:free",
+      "name": "Flint 1.1 (free)",
+      "vendor": "recursive",
+      "context": 262144,
+      "free": true,
+      "check": "single",
+      "price": {
+        "provider": "Recursive",
+        "official": true,
+        "input": 0,
+        "output": 0,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "bf16"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "z-ai/glm-5.4",
+      "name": "GLM 5.4",
+      "vendor": "Z.AI",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Z.AI",
+        "official": true,
+        "input": 1.4,
+        "output": 4.4,
+        "cacheRead": 0.26,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": {
+        "provider": "PrimeIntellect",
+        "input": 1.2,
+        "output": 4,
+        "quantization": "unknown",
+        "discount": null
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+      "name": "DeepSeek V4.1 Flash 1017 (TEE)",
+      "vendor": "DeepSeek",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Near AI",
+        "official": false,
+        "input": 0.3,
+        "output": 1.2,
+        "cacheRead": 0.006,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "z-ai/glm-5.3-flash:tee",
+      "name": "GLM 5.3 Flash (TEE)",
+      "vendor": "Z.AI",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Near AI",
+        "official": false,
+        "input": 0.08,
+        "output": 0.5,
+        "cacheRead": 0.012,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "minimax/minimax-m4",
+      "name": "MiniMax M4",
+      "vendor": "MiniMax",
+      "context": 1000000,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Minimax",
+        "official": true,
+        "input": 0.8,
+        "output": 3.1,
+        "cacheRead": 0.05,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "qwen/qwen4-35b-a3b",
+      "name": "Qwen4 35B A3B",
+      "vendor": "Qwen (Alibaba)",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Alibaba",
+        "official": true,
+        "input": 0.06,
+        "output": 0.36,
+        "cacheRead": 0.003,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": {
+        "provider": "Darkbloom",
+        "input": 0.024,
+        "output": 0.144,
+        "quantization": "int4",
+        "discount": null
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "qwen/qwen4-35b-a3b:tee",
+      "name": "Qwen4 35B A3B (TEE)",
+      "vendor": "Qwen (Alibaba)",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Chutes",
+        "official": false,
+        "input": 0.039,
+        "output": 0.29,
+        "cacheRead": 0.002925,
+        "discount": null,
+        "quantization": "fp4"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "thinkingmachines/inkling-2-mini:tee",
+      "name": "Inkling 2 Mini (TEE)",
+      "vendor": "thinkingmachines",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Chutes",
+        "official": false,
+        "input": 0.0241,
+        "output": 0.0965,
+        "cacheRead": 0.011399,
+        "discount": null,
+        "quantization": "fp4"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "z-ai/glm-5.1:tee",
+      "name": "GLM 5.1 (TEE)",
+      "vendor": "Z.AI",
+      "context": 202752,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Chutes",
+        "official": false,
+        "input": 0.94,
+        "output": 2.95,
+        "cacheRead": 0.17014,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "google/gemma-4-26b-a4b-it:tee",
+      "name": "Gemma 4 26B A4B  (TEE)",
+      "vendor": "Google",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Chutes",
+        "official": false,
+        "input": 0.032,
+        "output": 0.117,
+        "cacheRead": 0.00864,
+        "discount": null,
+        "quantization": "fp4"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "google/gemini-nano-banana-3",
+      "name": "Nano Banana 3",
+      "vendor": "Google",
+      "context": 131072,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "Google AI Studio",
+        "official": true,
+        "input": 1.5,
+        "output": 7.5,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": {
+        "provider": "Google",
+        "input": 1.5,
+        "output": 7.5,
+        "quantization": "unknown",
+        "discount": null
+      },
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "meta/muse-ember-1.1:free",
+      "name": "Muse Ember 1.1 (free)",
+      "vendor": "Meta",
+      "context": 1048576,
+      "free": true,
+      "check": "single",
+      "price": {
+        "provider": "Meta",
+        "official": true,
+        "input": 0,
+        "output": 0,
+        "cacheRead": null,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "amazon/ergo-1.0:tee",
+      "name": "Amazon Ergo (TEE)",
+      "vendor": "Amazon",
+      "context": 1048576,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Chutes",
+        "official": false,
+        "input": 0.765,
+        "output": 2.385,
+        "cacheRead": 0.025627,
+        "discount": 0.1,
+        "quantization": "mxfp4"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "qwen/qwen3.8-27b:tee",
+      "name": "Qwen3.8 27B (TEE)",
+      "vendor": "Qwen (Alibaba)",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Chutes",
+        "official": false,
+        "input": 0.06,
+        "output": 1.25,
+        "cacheRead": 0.01632,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "qwen/qwen3.6-27b:tee",
+      "name": "Qwen3.6 27B (TEE)",
+      "vendor": "Qwen (Alibaba)",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Chutes",
+        "official": false,
+        "input": 0.249,
+        "output": 2.43,
+        "cacheRead": 0.09462,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "google/gemma-4-31b-it:tee",
+      "name": "Gemma 4 31B (TEE)",
+      "vendor": "Google",
+      "context": 131072,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Chutes",
+        "official": false,
+        "input": 0.096,
+        "output": 0.296,
+        "cacheRead": 0.05664,
+        "discount": 0.2,
+        "quantization": "fp4"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "qwen/qwen3.5-27b:tee",
+      "name": "Qwen3.5-27B (TEE)",
+      "vendor": "Qwen (Alibaba)",
+      "context": 262144,
+      "free": false,
+      "check": "single",
+      "price": {
+        "provider": "Chutes",
+        "official": false,
+        "input": 0.18,
+        "output": 1.5,
+        "cacheRead": 0.045,
+        "discount": null,
+        "quantization": "fp8"
+      },
+      "cheapestHost": null,
+      "steps": [],
+      "flex": null,
+      "batch": null
+    },
+    {
+      "id": "openai/gpt-6.3-astra",
+      "name": "GPT-6.3 Astra",
+      "vendor": "OpenAI",
+      "context": 1050000,
+      "free": false,
+      "check": "confirmed",
+      "price": {
+        "provider": "OpenAI",
+        "official": true,
+        "input": 8,
+        "output": 40,
+        "cacheRead": 0.4,
+        "discount": null,
+        "quantization": "unknown"
+      },
+      "cheapestHost": null,
+      "steps": [
+        {
+          "fromPromptTokens": 272000,
+          "input": 16,
+          "output": 60,
+          "cacheRead": 0.8
+        }
+      ],
+      "flex": null,
+      "batch": {
+        "input": 4,
+        "output": 20
+      }
+    }
+  ]
+}
